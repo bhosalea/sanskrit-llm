@@ -1,0 +1,5 @@
+﻿[
+  {"question": "Give the IAST for धर्मक्षेत्रे", "expected": "dharmakṣetre"},
+  {"question": "What is the locative singular of rāma?", "expected": "rāme"},
+  {"question": "Split the sandhi in: tatrāpi", "expected": "tatra + api"}
+]
