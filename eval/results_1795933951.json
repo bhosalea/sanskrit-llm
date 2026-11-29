@@ -1,0 +1,86 @@
+[
+  {
+    "question": "Give the IAST for धर्मक्षेत्रे",
+    "expected": "dharmakṣetre",
+    "answer": "The word धर्मक्षेत्रे is a compound (tatpuruṣa) consisting of धर्म (dharma) + क्षेत्र (kṣetra), in the locative singular case (using the -e ending).\n\nAnswer: dharmakṣetre",
+    "auto_pass": true
+  },
+  {
+    "question": "Give the IAST for संस्कृतम्",
+    "expected": "saṃskṛtam",
+    "answer": "The word संस्कृतम् in IAST is:\n\nAnswer: saṃskṛtam",
+    "auto_pass": true
+  },
+  {
+    "question": "What is the locative singular of rāma?",
+    "expected": "rāme",
+    "answer": "The noun *rāma* is an **a-stem** masculine noun. The locative singular ending for a-stem nouns is **-e**.\n\nTherefore: *rāma* + *-e* = **rāme**\n\nAnswer: rāme",
+    "auto_pass": true
+  },
+  {
+    "question": "What is the nominative plural of rāma?",
+    "expected": "rāmāḥ",
+    "answer": "The word **rāma** is a masculine noun of the **a-stem** (also called the short-a stem) declension.\n\nFor masculine a-stem nouns, the nominative plural ending is **-āḥ**.\n\nThe stem is **rāma-**, so we drop the stem vowel and add **-āḥ**:\n\n**rāma-** + **-āḥ** → **rāmāḥ**\n\nAnswer: rāmāḥ",
+    "auto_pass": true
+  },
+  {
+    "question": "What is the instrumental singular of rāma?",
+    "expected": "rāmeṇa",
+    "answer": "The instrumental singular of **rāma** (a masculine a-stem noun) is formed by adding the suffix **-ena** to the stem **rāma-**.\n\n**rāma + ena = rāmeṇa**\n\n(The **n** becomes retroflex **ṇ** due to the influence of the preceding **r** — this is a sandhi rule known as *ṇatva*.)\n\nAnswer: rāmeṇa",
+    "auto_pass": true
+  },
+  {
+    "question": "What is the genitive singular of rāma?",
+    "expected": "rāmasya",
+    "answer": "The word **rāma** is an *a*-stem masculine noun. The genitive singular of *a*-stem nouns takes the ending **-sya**.\n\nThus: **rāma** + **sya** = **rāmasya** (of Rāma).\n\nAnswer: rāmasya",
+    "auto_pass": true
+  },
+  {
+    "question": "What is the accusative singular of phala?",
+    "expected": "phalam",
+    "answer": "The word **phala** (fruit/result) is a neuter noun of the *a*-stem declension.\n\nFor neuter nouns, the accusative singular is identical to the nominative singular.\n\nThe nominative/accusative singular of **phala** is **phalam**.\n\nAnswer: phalam",
+    "auto_pass": true
+  },
+  {
+    "question": "Give the 3rd person singular present (parasmaipada) of bhū.",
+    "expected": "bhavati",
+    "answer": "The root **bhū** (to be) belongs to the first gaṇa (bhvādi). It takes the vikaraṇa **a** (śap), and with the third person singular parasmaipada ending **ti**:\n\nbhū + a + ti → bho + a + ti (by guṇa of ū) → bhavati (by ayāvādesa: o → av before a vowel)\n\nAnswer: bhavati",
+    "auto_pass": true
+  },
+  {
+    "question": "Give the 3rd person singular present of gam (to go).",
+    "expected": "gacchati",
+    "answer": "The root **gam** (to go) belongs to the first gaṇa (bhvādi). In the present tense, the root undergoes samprasāraṇa-like reduction — actually, the root **gam** forms its present stem as **gaccha** (with the insertion of **cha** and shortening).\n\n- Root: **gam**\n- Present stem: **gaccha**\n- 3rd person singular present (parasmaipada): **gacchati**\n\nAnswer: gacchati",
+    "auto_pass": true
+  },
+  {
+    "question": "Split the sandhi in: tatrāpi",
+    "expected": "tatra + api",
+    "answer": "**Sandhi Analysis of *tatrāpi*:**\n\nThe word *tatrāpi* involves a vowel sandhi.\n\nWe have two words:\n- *tatra* (ending in **a**)\n- *api* (beginning with **a**)\n\nWhen **a + a** combine, they become **ā** (dīrgha sandhi / vowel coalescence).\n\nSo: *tatra* + *api* → *tatrāpi*\n\nAnswer: tatra + api",
+    "auto_pass": true
+  },
+  {
+    "question": "Split the sandhi in: nāsti",
+    "expected": "na + asti",
+    "answer": "The word **nāsti** combines:\n\n- **na** (not)\n- **asti** (is/exists)\n\nThe sandhi rule at play: **a + a → ā** (two short 'a' vowels merge into a long 'ā')\n\nSo: **na + asti → nāsti**\n\nAnswer: na asti",
+    "auto_pass": true
+  },
+  {
+    "question": "Join with sandhi: deva + indra",
+    "expected": "devendra",
+    "answer": "When **a** (short or long) meets **i**, they combine to form **e** (a + i → e) by the rule of **guṇa** substitution in vowel sandhi.\n\n**deva** ends in **a**\n**indra** begins with **i**\n\na + i → e\n\nAnswer: devendra",
+    "auto_pass": true
+  },
+  {
+    "question": "Join with sandhi: sat + jana",
+    "expected": "sajjana",
+    "answer": "Let me analyze this sandhi step by step.\n\n**sat + jana**\n\nThe final consonant of **sat** is **t**, and the initial sound of **jana** is **j**.\n\n**Rule:** When **t** is followed by **j**, the **t** assimilates to the palatal class. The **t** becomes **j** (the voiceless stop becomes voiced to match **j**, and shifts to the palatal position).\n\nSpecifically: **t + j → jj**, which is written as **jj**.\n\nSo: **sat + jana → sajjana**\n\nAnswer: sajjana",
+    "auto_pass": true
+  },
+  {
+    "question": "Join with sandhi: tat + ca",
+    "expected": "tacca",
+    "answer": "When **tat** (ending in **-t**) is followed by **ca** (beginning with **-c**):\n\nThe rule is that a final **-t** before a palatal (**c, ch, j, jh, ś**) becomes a palatal stop. Specifically, **-t** assimilates to **-c** before **c**.\n\nSo: **tat** + **ca** → **tac ca**\n\nAnswer: tac ca",
+    "auto_pass": true
+  }
+]

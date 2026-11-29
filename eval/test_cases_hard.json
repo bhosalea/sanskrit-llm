@@ -1,0 +1,15 @@
+﻿[
+  {"question": "Give the aorist 3rd person singular (parasmaipada) of bhū.", "expected": "abhūt"},
+  {"question": "Give the perfect 3rd person singular (parasmaipada) of kṛ.", "expected": "cakāra"},
+  {"question": "Give the 3rd person dual present (parasmaipada) of bhū.", "expected": "bhavataḥ"},
+  {"question": "What is the dative singular of the feminine noun nadī?", "expected": "nadyai"},
+  {"question": "What is the genitive plural of agni?", "expected": "agnīnām"},
+  {"question": "What is the ablative singular of pitṛ?", "expected": "pituḥ"},
+  {"question": "Join with sandhi: tat + hi", "expected": "taddhi"},
+  {"question": "Join with sandhi: manas + hara", "expected": "manohara"},
+  {"question": "Join with sandhi: punar + api", "expected": "punarapi"},
+  {"question": "Split the sandhi in: yadyapi", "expected": "yadi + api"},
+  {"question": "Split the sandhi in: sūryodaya", "expected": "sūrya + udaya"},
+  {"question": "Which Aṣṭādhyāyī sūtra number is 'iko yaṇaci'?", "expected": "6.1.77"},
+  {"question": "Which Aṣṭādhyāyī sūtra number is 'vṛddhir ādaic'?", "expected": "1.1.1"}
+]
