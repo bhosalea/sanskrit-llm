@@ -1,0 +1,20 @@
+[
+  {
+    "question": "Give the IAST for धर्मक्षेत्रे",
+    "expected": "dharmakṣetre",
+    "answer": "The IAST for धर्मक्षेत्रे is:\n\n**dharmakṣetre**\n\nThis is the locative singular of the compound noun *dharmakṣetra* (neuter), meaning \"in the field of dharma.\"",
+    "auto_pass": true
+  },
+  {
+    "question": "What is the locative singular of rāma?",
+    "expected": "rāme",
+    "answer": "The locative singular of **rāma** (a masculine *a*-stem noun) is **rāme** (रामे).\n\nIt follows the standard *a*-stem declension pattern, with the locative singular ending **-e** added to the stem.",
+    "auto_pass": true
+  },
+  {
+    "question": "Split the sandhi in: tatrāpi",
+    "expected": "tatra + api",
+    "answer": "## Sandhi Split: tatrāpi\n\n**tatrāpi** = **tatra** + **api**\n\n### Analysis:\n- **tatra** (there) ends in **-a**\n- **api** (also/even) begins with **a-**\n- The two short **a**'s combine → **ā** (vowel sandhi: a + a = ā)\n\nThis is a case of **savarna dīrgha sandhi** (similar vowel coalescence): a + a = ā",
+    "auto_pass": false
+  }
+]

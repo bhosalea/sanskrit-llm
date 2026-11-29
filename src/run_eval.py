@@ -1,4 +1,4 @@
-﻿import json, time, unicodedata
+﻿import json, time, unicodedata, re
 from dotenv import load_dotenv
 import anthropic
 
@@ -7,7 +7,9 @@ client = anthropic.Anthropic()
 cases = json.load(open("eval/test_cases.json", encoding="utf-8-sig"))
 
 def norm(s):
-    return unicodedata.normalize("NFC", s).lower()
+    s = unicodedata.normalize("NFC", s).lower()
+    return re.sub(r"[\s+*_`,.:;()\-=→]", "", s)
+#    return unicodedata.normalize("NFC", s).lower()
 
 results, passed = [], 0
 for c in cases:

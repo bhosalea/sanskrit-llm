@@ -1,5 +1,16 @@
 ﻿[
   {"question": "Give the IAST for धर्मक्षेत्रे", "expected": "dharmakṣetre"},
+  {"question": "Give the IAST for संस्कृतम्", "expected": "saṃskṛtam"},
   {"question": "What is the locative singular of rāma?", "expected": "rāme"},
-  {"question": "Split the sandhi in: tatrāpi", "expected": "tatra + api"}
+  {"question": "What is the nominative plural of rāma?", "expected": "rāmāḥ"},
+  {"question": "What is the instrumental singular of rāma?", "expected": "rāmeṇa"},
+  {"question": "What is the genitive singular of rāma?", "expected": "rāmasya"},
+  {"question": "What is the accusative singular of phala?", "expected": "phalam"},
+  {"question": "Give the 3rd person singular present (parasmaipada) of bhū.", "expected": "bhavati"},
+  {"question": "Give the 3rd person singular present of gam (to go).", "expected": "gacchati"},
+  {"question": "Split the sandhi in: tatrāpi", "expected": "tatra + api"},
+  {"question": "Split the sandhi in: nāsti", "expected": "na + asti"},
+  {"question": "Join with sandhi: deva + indra", "expected": "devendra"},
+  {"question": "Join with sandhi: sat + jana", "expected": "sajjana"},
+  {"question": "Join with sandhi: tat + ca", "expected": "tacca"}
 ]
