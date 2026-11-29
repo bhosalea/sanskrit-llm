@@ -1,0 +1,80 @@
+[
+  {
+    "question": "Give the aorist 3rd person singular (parasmaipada) of bhū.",
+    "expected": "abhūt",
+    "answer": "The root **bhū** (to be) forms its aorist using the sigmatic aorist (s-aorist) in the parasmaipada.\n\nThe 3rd person singular parasmaipada aorist of **bhū** is formed as follows:\n\n- Augment: **a-**\n- Root: **bhū**\n- Aorist suffix: **-s-**\n- 3sg. ending: **-t** (with the augment and phonological adjustments)\n\nThe form is: **a + bhū + s + t** → **abhūt**\n\nThe **-s-** is lost due to the rule that **s** is dropped after a long vowel before **t** (or rather, here it simplifies: abhū + s + t → abhūt, with the **s** lost between the long vowel and **t** by the rule of **lopa** in certain environments — specifically, the sibilant is dropped after **ū** before **t**).\n\nAnswer: abhūt",
+    "auto_pass": true
+  },
+  {
+    "question": "Give the perfect 3rd person singular (parasmaipada) of kṛ.",
+    "expected": "cakāra",
+    "answer": "The perfect of √kṛ (to do) in the 3rd person singular parasmaipada is formed using the reduplicated perfect stem. The root kṛ reduplicates to ca-kṛ-, and the 3rd sg. perfect parasmaipada ending is -a.\n\nThe form is: ca-kā-ra (the root vowel is strengthened to guṇa, giving *kar*, then vṛddhi in 3sg giving *kār* → cakāra).\n\nAnswer: cakāra",
+    "auto_pass": true
+  },
+  {
+    "question": "Give the 3rd person dual present (parasmaipada) of bhū.",
+    "expected": "bhavataḥ",
+    "answer": "The root **bhū** (to be) in the present tense (laṭ) uses the thematic conjugation. For the 3rd person dual parasmaipada, we take the present stem **bhava-** and add the ending **-taḥ**.\n\n**bhava- + taḥ = bhavataḥ**\n\nAnswer: bhavataḥ",
+    "auto_pass": true
+  },
+  {
+    "question": "What is the dative singular of the feminine noun nadī?",
+    "expected": "nadyai",
+    "answer": "The noun *nadī* (river) belongs to the long *ī*-stem feminine declension.\n\nFor the dative singular of feminine *ī*-stem nouns, the ending is **-yai**, which combines with the stem to give:\n\n*nadī* → *nad-* + *yai* = **nadyai**\n\nAnswer: nadyai",
+    "auto_pass": true
+  },
+  {
+    "question": "What is the genitive plural of agni?",
+    "expected": "agnīnām",
+    "answer": "The word **agni** (m., i-stem) follows the i-stem declension pattern.\n\nThe genitive plural of i-stem masculines is formed with the ending **-īnām**.\n\nagni + īnām → **agnīnām**\n\nAnswer: agnīnām",
+    "auto_pass": true
+  },
+  {
+    "question": "What is the ablative singular of pitṛ?",
+    "expected": "pituḥ",
+    "answer": "The noun *pitṛ* belongs to the ṛ-stem declension. In the ablative singular, this noun takes the **-ur** form (like the genitive singular, which is *pituḥ*... let me be precise).\n\nFor *pitṛ* (father), the ablative singular is formed with the weak stem *pitu-* + the ablative singular ending. For ṛ-stem nouns, the ablative singular is identical to the genitive singular.\n\nThe ablative singular = **pituḥ** (from *pitu-* + *-aḥ* → *pituḥ*)\n\nAnswer: pituḥ",
+    "auto_pass": true
+  },
+  {
+    "question": "Join with sandhi: tat + hi",
+    "expected": "taddhi",
+    "answer": "Let me work through this carefully.\n\n**tat + hi**\n\nThe final consonant of **tat** is **t**. The following sound **h** is a voiced aspirate.\n\nAccording to Sanskrit sandhi rules, when a stop precedes **h**, the stop becomes voiced (since h is voiced), and the **h** becomes the voiced aspirate of the same class as the preceding stop. So:\n\n- **t** (dental) + **h** → **d** + **dh** = **ddh**\n\nThus: **tat + hi** → **tad dhi** → **taddhi**\n\nAnswer: taddhi",
+    "auto_pass": true
+  },
+  {
+    "question": "Join with sandhi: manas + hara",
+    "expected": "manohara",
+    "answer": "## Sandhi Analysis\n\n**manas + hara**\n\nThe word **manas** ends in **s** (a visarga situation — but here it is actually the stem-final **s**).\n\nLet me analyze carefully:\n\n- **manas** ends in **s** preceded by **a**\n- **hara** begins with **h**\n\n**Visarga sandhi rule:** When visarga (from final **s**) precedes **h**, the visarga becomes **o** and the **h** remains (the **a** + visarga before **h** → **o**).\n\nWait — let me re-examine. **manas** in its final form before sandhi:\n\n- The final **s** of **manas** becomes visarga in pausa/before certain sounds → **manaḥ**\n- **manaḥ + hara**: visarga preceded by **a**, followed by **h** (a voiced sound)\n- Rule: **aḥ + voiced consonant** → **o** + (visarga dropped, consonant remains)\n- So: **manaḥ + hara** → **mano hara** → **manohara**\n\nThe result is **manohara**.\n\nAnswer: manohara",
+    "auto_pass": true
+  },
+  {
+    "question": "Join with sandhi: punar + api",
+    "expected": "punarapi",
+    "answer": "**Analysis:**\n\nThe word **punar** ends in **r**, and **api** begins with a vowel **a**.\n\n**Rule:** When **r** is followed by a vowel, the **r** is retained as is (visarga does not apply here since this is **r**, not **ḥ**). The **r** simply continues before the following vowel.\n\n**Result:** punar + api → **punarapi**\n\nAnswer: punarapi",
+    "auto_pass": true
+  },
+  {
+    "question": "Split the sandhi in: yadyapi",
+    "expected": "yadi + api",
+    "answer": "I need to split the sandhi in \"yadyapi\".\n\n**Analysis:**\n\n\"yadyapi\" = यद्यपि\n\nThis is a case of **yac-sandhi** (or consonant sandhi):\n\nThe base words are:\n- **yadi** (यदि) — \"if/although\"\n- **api** (अपि) — \"even/also\"\n\n**Sandhi rule applied:** When **yadi** is followed by **api**, the final **i** of *yadi* combines with the initial **a** of *api*. Actually, let me reconsider:\n\n**yadi + api** → the final **i** + **a** → **ya** (by vowel sandhi, i + a = ya), giving **yadyapi**.\n\nSpecifically: **i + a → ya** (semivowel substitution, *iको यण्*: i → y before a vowel)\n\nSo: yad**i** + **a**pi → yady + api = **yadyapi**\n\nAnswer: yadi + api",
+    "auto_pass": true
+  },
+  {
+    "question": "Split the sandhi in: sūryodaya",
+    "expected": "sūrya + udaya",
+    "answer": "## Sandhi Analysis\n\n**sūryodaya**\n\nLooking at this compound, I need to identify where the sandhi junction occurs.\n\nThe word breaks down as:\n- **sūrya** (sun) + **udaya** (rising)\n\nThe sandhi rule applied here is **Vowel Sandhi (Guṇa/Vṛddhi)**: \n\n**a + u → o** (Guṇa sandhi)\n\nThe final **-a** of *sūrya* and the initial **-u** of *udaya* combine to form **-o-**.\n\nSo: **sūrya + udaya = sūryodaya**\n\nAnswer: sūrya + udaya",
+    "auto_pass": true
+  },
+  {
+    "question": "Which Aṣṭādhyāyī sūtra number is 'iko yaṇaci'?",
+    "expected": "6.1.77",
+    "answer": "The sūtra 'iko yaṇaci' is found in the first chapter, third adhyāya... let me be precise.\n\n'iko yaṇaci' is Aṣṭādhyāyī sūtra **6.1.77**.\n\nWait, let me reconsider. This is a sandhi rule dealing with the substitution of yaṇ (y, v, r, l) for ik (i, u, ṛ, ḷ) when followed by ac (a vowel). This is a well-known sūtra.\n\nThe sūtra 'iko yaṇaci' is 6.1.77.\n\nAnswer: 6.1.77",
+    "auto_pass": true
+  },
+  {
+    "question": "Which Aṣṭādhyāyī sūtra number is 'vṛddhir ādaic'?",
+    "expected": "1.1.1",
+    "answer": "The sūtra 'vṛddhir ādaic' is the very first sūtra of the Aṣṭādhyāyī.\n\nAnswer: 1.1.1",
+    "auto_pass": true
+  }
+]

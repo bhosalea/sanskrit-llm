@@ -1,0 +1,74 @@
+[
+  {
+    "question": "Split the sandhi in: pāṇḍavāścaiva",
+    "expected": "pāṇḍavāḥ ca eva",
+    "answer": "I need to split the sandhi in: **pāṇḍavāścaiva**\n\nLet me analyze this step by step.\n\nThe string is: pāṇḍavāścaiva\n\nLooking at the junction **āśc**: this involves a sibilant sandhi. The sequence **āśc** comes from **āḥ + c**, where visarga before **c** becomes **ś**.\n\nSo:\n- **pāṇḍavāḥ** + **ca** + **eva**\n\nWait, let me also check **caiva** = **ca** + **eva** (simple vowel sandhi: **a + e → ai**... actually **a + e → e** with the **a** being dropped? No: **ca + eva → caiva** via **a + e → ai** ... actually **a** + **e** = **a** is dropped and **e** remains, giving **ceva**... \n\nLet me reconsider: **ca + eva**: by vowel sandhi, **a + e → e** (the **a** is absorbed), giving **ceva**. But the form is **caiva**, which suggests **ca** is kept separate and **eva** is kept — or alternatively **caiva** = **ca** + **iva**? No.\n\nActually **caiva** is a standard combination: **ca + eva** where by sandhi **a + e → ai** (using the rule that **a/ā + e/ai → ai**). Yes: **a + e → ai**, giving **c-ai-va** = **caiva**. ✓\n\nSo the full split:\n\n**pāṇḍavāḥ** + **ca** + **eva**\n\n- **pāṇḍavāḥ ca** → visarga before voiceless **c**: visarga becomes **ś**, and the preceding **ā** remains, giving **pāṇḍavāśca**\n- **ca + eva** → **a + e = ai**, giving **caiva**\n\nAnswer: pāṇḍavāḥ ca eva",
+    "auto_pass": true
+  },
+  {
+    "question": "Split the sandhi in: kimakurvata",
+    "expected": "kim akurvata",
+    "answer": "I need to split the sandhi in \"kimakurvata.\"\n\nThe word \"kimakurvata\" combines:\n- **kim** (what) + **akurvata** (they did)\n\nHere, the final **m** of **kim** before a vowel remains as **m** (this is actually no sandhi change — **m** before a vowel stays **m** in some analyses, but strictly speaking, **m** before a vowel can remain or become anusvāra).\n\nActually, let me reconsider. In external sandhi, **m** followed by a vowel remains **m**. So **kim + akurvata** → **kimakurvata** (the **m** stays before the vowel **a**).\n\nThe split is: **kim** + **akurvata**\n\nAnswer: kim akurvata",
+    "auto_pass": true
+  },
+  {
+    "question": "Split the sandhi in: karmaṇyevādhikāraste",
+    "expected": "karmaṇi eva adhikāraḥ te",
+    "answer": "I need to split the sandhi in: karmaṇyevādhikāraste\n\nLet me analyze this step by step.\n\n**karmaṇyevādhikāraste**\n\nFirst, let me identify the components:\n\n1. **karmaṇi** + **eva** → karmaṇyeva (i + e → ye, vowel sandhi)\n   - karmaṇi + eva → karmaṇy + eva = karmaṇyeva\n\n2. **eva** + **adhikāraḥ** → evādhikāraḥ (a + a → ā, vowel sandhi)\n   - eva + adhikāraḥ → evādhikāraḥ\n\n3. **adhikāraḥ** + **te** → adhikāraste (aḥ + t → as + t → āste... )\n   - Actually: adhikāraḥ + te → visarga sandhi: aḥ before voiced consonant... but 't' is unvoiced.\n   - Wait: aḥ + t (unvoiced) → the visarga remains or becomes 'as': **adhikāraḥ te** — before voiceless consonant, visarga is retained as visarga or becomes 's'.\n   - adhikāraḥ + te → adhikāraste (visarga → s before voiceless 't')\n\nSo the split is:\n\n**karmaṇi + eva + adhikāraḥ + te**\n\nAnswer: karmaṇi eva adhikāraḥ te",
+    "auto_pass": true
+  },
+  {
+    "question": "What is the verbal root of the form akurvata?",
+    "expected": "kṛ",
+    "answer": "Let me analyze the form **akurvata**.\n\n- **a-** : augment (past tense marker)\n- **kurv-** : stem\n- **-ata** : imperfect middle ending, 3rd person plural\n\nThe stem **kurv-** points to the root **kṛ** (to do, to make), which appears as **kurv-** before vowel-initial suffixes in its present stem (**kurv-ate**, etc.). This form belongs to the **tanādi** (8th) class, with the present stem **kuru/kurv-**.\n\nAnswer: kṛ",
+    "auto_pass": true
+  },
+  {
+    "question": "Name the lakāra (tense/mood) of akurvata, using the Sanskrit term.",
+    "expected": "laṅ",
+    "answer": "Let me analyze the form **akurvata**.\n\n**akurvata** = **a** (augment) + **kurv** (root kṛ) + **ata** (ending)\n\nThe ending **-ata** is the third person plural ātmanepada ending. The augment **a-** indicates a past tense (laṅ, liṭ, luṅ, or laṅ-based forms).\n\nThe form **kurv + ata** with the augment points to **laṅ** (imperfect), where the ātmanepada third plural ending is **-anta** → but here we see **-ata**.\n\nActually, let me reconsider. In **laṅ** (imperfect), 3rd plural ātmanepada: the ending is **-anta** (e.g., *akurvanta*). \n\nThe ending **-ata** is the 3rd plural ātmanepada in **laṅ** for certain classes, but more precisely **-ata** as 3rd pl. ātmanepada with augment corresponds to **luṅ** (aorist) — specifically the imperfect **laṅ** uses -anta, while **luṅ** (aorist) for root kṛ in ātmanepada 3rd plural: *akṛṣata*.\n\nReconsidering: **akurvata** — the base **kurva** comes from kṛ (8th class, *u*-class: *karo/kuru*). In **laṅ**, 3rd plural ātmanepada of class 8: *akurvata* (with ending **-ata** after the class 8 stem **kurv-** + **a** thematic vowel + **ta** → **kurvata** with augment → **akurvata**). Yes, this is **laṅ**.\n\nAnswer: laṅ",
+    "auto_pass": true
+  },
+  {
+    "question": "Identify case and number of yuyutsavaḥ (from yuyutsu).",
+    "expected": "nominative plural",
+    "answer": "**yuyutsu** is a nominal stem (a *u*-stem adjective/noun, derived from the desiderative of √yudh, meaning \"desirous of fighting\").\n\nFor *u*-stem nouns/adjectives, the nominative plural masculine ending is **-avaḥ** (from -avaḥ < u + as).\n\n**yuyutsavaḥ** = yuyutsu + (nom. pl. masc. ending -avaḥ)\n\nThis is the **nominative plural** (masculine).\n\nAnswer: nominative plural",
+    "auto_pass": true
+  },
+  {
+    "question": "Which Aṣṭādhyāyī sūtra number is 'ād guṇaḥ'?",
+    "expected": "6.1.87",
+    "answer": "The sūtra 'ād guṇaḥ' is found in the Aṣṭādhyāyī at **6.1.87**.\n\nThis sūtra states that after **ā** (the substitute for the aorist augment, or more precisely, it deals with guṇa substitution), and it is a foundational sūtra for guṇa replacement rules — specifically, it teaches that guṇa occurs (in the relevant phonological/grammatical contexts following **a/ā**).\n\nAnswer: 6.1.87",
+    "auto_pass": true
+  },
+  {
+    "question": "Which Aṣṭādhyāyī sūtra number is 'eco'yavāyāvaḥ'?",
+    "expected": "6.1.78",
+    "answer": "The sūtra **eco'yavāyāvaḥ** is found in the Aṣṭādhyāyī. It teaches that the vowels **e, o, ai, au** (the **ec** vowels) are replaced by **ay, av, āy, āv** respectively before a vowel (i.e., when not in final position before a vowel in certain sandhi contexts).\n\nThis sūtra is **6.1.78**.\n\nAnswer: 6.1.78",
+    "auto_pass": true
+  },
+  {
+    "question": "Which Aṣṭādhyāyī sūtra number is 'vṛddhir eci'?",
+    "expected": "6.1.88",
+    "answer": "The sūtra 'vṛddhir āt ec' (not 'vṛddhir eci' — let me address this carefully) defines vṛddhi as ā, e, o, ai, au. Wait, let me reconsider the exact wording.\n\nThe sūtra that defines vṛddhi is **1.1.1**: **vṛddhir āt ec** — this states that ā, and the sounds ec (e, o, ai, au) are called vṛddhi.\n\nThe form 'vṛddhir eci' appears to be the sūtra in sandhi/contextual form or a slight variant. The sūtra is indeed **1.1.1** of the Aṣṭādhyāyī.\n\nAnswer: 1.1.1",
+    "auto_pass": false
+  },
+  {
+    "question": "Which Aṣṭādhyāyī sūtra number is 'stoḥ ścunā ścuḥ'?",
+    "expected": "8.4.40",
+    "answer": "The sūtra 'stoḥ ścunā ścuḥ' is found in the Aṣṭādhyāyī at **8.4.40**.\n\nThis sūtra deals with the assimilation (sandhi) rule where the dental sibilant **s** and the dental stops (the **t**-class, i.e., *tu*) become palatal (*ś* and the *c*-class, i.e., *cu*) when in contact with a palatal (*ścु*-class sound).\n\nAnswer: 8.4.40",
+    "auto_pass": true
+  },
+  {
+    "question": "Name the compound type (Sanskrit term) of rājapuruṣa (the king's man).",
+    "expected": "ṣaṣṭhītatpuruṣa",
+    "answer": "I need to analyze the compound **rājapuruṣa** (rājan + puruṣa = \"the king's man / a man of the king\").\n\nThe relationship between the members: **rājñaḥ puruṣaḥ** — \"a man *of* the king,\" where the first member (rājan) stands in the genitive (ṣaṣṭhī) relationship to the second member (puruṣa), and the whole compound refers to the second member (puruṣa). The final meaning is a person — so the compound is **tatpuruṣa** type, specifically the genitive tatpuruṣa.\n\nThe general compound type (samāsa) is **tatpuruṣa**.\n\nAnswer: tatpuruṣa",
+    "auto_pass": false
+  },
+  {
+    "question": "Name the compound type (Sanskrit term) of mahābāhu (one with mighty arms).",
+    "expected": "bahuvrīhi",
+    "answer": "The compound **mahābāhu** (महाबाहु) means \"one whose arms are mighty/great.\" The adjective (great) modifies a part of the body belonging to the referent, and the whole compound refers to a person described by that attribute. This is a **bahuvrīhi** (exocentric/possessive compound), where the meaning points outside the compound itself — not \"great arms\" (which would be a tatpuruṣa or karmadhāraya), but \"one who has great arms.\"\n\nAnswer: bahuvrīhi",
+    "auto_pass": true
+  }
+]

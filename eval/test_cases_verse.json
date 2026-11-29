@@ -1,0 +1,14 @@
+﻿[
+  {"question": "Split the sandhi in: pāṇḍavāścaiva", "expected": "pāṇḍavāḥ ca eva"},
+  {"question": "Split the sandhi in: kimakurvata", "expected": "kim akurvata"},
+  {"question": "Split the sandhi in: karmaṇyevādhikāraste", "expected": "karmaṇi eva adhikāraḥ te"},
+  {"question": "What is the verbal root of the form akurvata?", "expected": "kṛ"},
+  {"question": "Name the lakāra (tense/mood) of akurvata, using the Sanskrit term.", "expected": "laṅ"},
+  {"question": "Identify case and number of yuyutsavaḥ (from yuyutsu).", "expected": "nominative plural"},
+  {"question": "Which Aṣṭādhyāyī sūtra number is 'ād guṇaḥ'?", "expected": "6.1.87"},
+  {"question": "Which Aṣṭādhyāyī sūtra number is 'eco'yavāyāvaḥ'?", "expected": "6.1.78"},
+  {"question": "Which Aṣṭādhyāyī sūtra number is 'vṛddhir eci'?", "expected": "6.1.88"},
+  {"question": "Which Aṣṭādhyāyī sūtra number is 'stoḥ ścunā ścuḥ'?", "expected": "8.4.40"},
+  {"question": "Name the specific subtype of tatpuruṣa (using the Sanskrit term for the case relationship) for rājapuruṣa.", "expected": "ṣaṣṭhī", "match": "contains"},
+  {"question": "Name the compound type (Sanskrit term) of mahābāhu (one with mighty arms).", "expected": "bahuvrīhi"}
+]

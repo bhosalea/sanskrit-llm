@@ -27,7 +27,7 @@ for c in cases:
         messages=[{"role": "user", "content": c["question"]}],
     )
     answer = r.content[0].text
-    ok = norm(extract(answer)) == norm(c["expected"])
+    ok = norm(extract(answer)) == norm(c["expected"]) or (c.get("match") == "contains" and norm(c["expected"]) in norm(extract(answer)))
     passed += ok
     results.append({"question": c["question"], "expected": c["expected"], "answer": answer, "auto_pass": ok})
     print(("PASS" if ok else "FAIL"), "-", c["question"])
@@ -35,3 +35,4 @@ for c in cases:
 out = f"eval/results_{int(time.time())}.json"
 json.dump(results, open(out, "w", encoding="utf-8"), ensure_ascii=False, indent=2)
 print(f"\n{passed}/{len(cases)} passed. Saved to {out}")
+

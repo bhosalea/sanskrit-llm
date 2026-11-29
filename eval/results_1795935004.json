@@ -1,0 +1,74 @@
+[
+  {
+    "question": "Split the sandhi in: pāṇḍavāścaiva",
+    "expected": "pāṇḍavāḥ ca eva",
+    "answer": "I need to split the sandhi in: **pāṇḍavāścaiva**\n\nLet me analyze this step by step.\n\nThe string is: pāṇḍavāścaiva\n\nFirst, let me identify the sandhi junction. We have **ś** which often results from sandhi involving **s**.\n\nLooking at the sequence **āśc**: this comes from **āḥ + c**, where visarga **ḥ** before voiceless consonant **c** becomes **ś** (visarga sandhi).\n\nSo:\n- **pāṇḍavāḥ** + **ca** + **eva**\n\nThen **caiva** = **ca** + **eva**, where **a + e → ai** (vowel sandhi / guṇa/vṛddhi): actually **a + e → ai** is a standard vowel sandhi (a/ā + e → ai).\n\nSo: **ca + eva → caiva** ✓\n\nAnd **pāṇḍavāḥ + ca → pāṇḍavāśca** ✓\n\nThe full split is: **pāṇḍavāḥ** + **ca** + **eva**\n\nAnswer: pāṇḍavāḥ ca eva",
+    "auto_pass": true
+  },
+  {
+    "question": "Split the sandhi in: kimakurvata",
+    "expected": "kim akurvata",
+    "answer": "I need to split the sandhi in \"kimakurvata.\"\n\nThe word breaks down as follows:\n\n\"kim\" + \"akurvata\"\n\nHere, the final \"m\" of \"kim\" remains before a vowel. Wait — let me reconsider. In sandhi, \"kim\" before a vowel: the \"m\" of \"kim\" before a vowel remains as \"m\" (no change needed, as anusvāra before vowels stays as \"m\").\n\nActually, \"kim\" + \"akurvata\" — before a vowel, the anusvāra/m of \"kim\" simply remains. The combined form would be \"kim akurvata\" (with the m retained). The written form \"kimakurvata\" is simply these two words joined in writing.\n\nSo the split is: **kim** + **akurvata**\n\nAnswer: kim akurvata",
+    "auto_pass": true
+  },
+  {
+    "question": "Split the sandhi in: karmaṇyevādhikāraste",
+    "expected": "karmaṇi eva adhikāraḥ te",
+    "answer": "I need to split the sandhi in: karmaṇyevādhikāraste\n\nLet me analyze this step by step.\n\n**karmaṇyevādhikāraste**\n\nFirst, let me identify the components:\n\n1. **karmaṇi** + **eva** → karmaṇyeva (i + e → ye, vowel sandhi: i before e becomes y)\n   - karmaṇi + eva = karmaṇyeva ✓\n\n2. **eva** + **adhikāraḥ** → evādhikāraḥ (a + a → ā, vowel sandhi)\n   - eva + adhikāraḥ = evādhikāraḥ ✓\n\n3. **adhikāraḥ** + **te** → adhikāraste (aḥ + t → as + t → aste, visarga sandhi: aḥ before voiced... wait)\n   - adhikāraḥ + te: visarga sandhi — aḥ before **t** (voiceless): aḥ remains as aḥ... \n   - Actually: **aḥ** before voiceless consonant **t** → **as** (the visarga before voiceless consonant can remain or become s). Here aḥ + te → aste (the aḥ becomes as, written as \"as\" before t, giving \"aste\")\n   - adhikāraḥ + te = adhikāraste ✓\n\nSo the full split is:\n\n**karmaṇi + eva + adhikāraḥ + te**\n\nAnswer: karmaṇi eva adhikāraḥ te",
+    "auto_pass": true
+  },
+  {
+    "question": "What is the verbal root of the form akurvata?",
+    "expected": "kṛ",
+    "answer": "Let me analyze the form **akurvata**.\n\n- **a-** : augment (indicating past tense)\n- **kurv-** : this is the stem derived from the root\n- **-ata** : third person plural middle (ātmanepada) ending of the imperfect\n\nThe stem **kurv-** comes from the root **kṛ** (to do, to make), class 8 (tanādi/kryādi — actually class 8, with present stem **karo/kuru**). The imperfect middle 3rd plural of **kṛ** (class 8) is **akurvata**.\n\nAnswer: kṛ",
+    "auto_pass": true
+  },
+  {
+    "question": "Name the lakāra (tense/mood) of akurvata, using the Sanskrit term.",
+    "expected": "laṅ",
+    "answer": "Let me analyze the form **akurvata**.\n\n**akurvata** = **a** (augment) + **kur** (root √kṛ, doing) + **vata** (ending)\n\nThe ending **-ata** (3rd person plural, ātmanepada) with the augment **a-** points to past tense. \n\n- The augment **a-** indicates a past (laṅ-class) form.\n- The ending **-ata** is the 3rd plural ātmanepada termination in **laṅ** (imperfect).\n\nThis is **laṅ** (the imperfect).\n\nAnswer: laṅ",
+    "auto_pass": true
+  },
+  {
+    "question": "Identify case and number of yuyutsavaḥ (from yuyutsu).",
+    "expected": "nominative plural",
+    "answer": "**yuyutsu** is a nominal stem (a desiderative adjective/noun meaning \"wishing to fight\").\n\nThe stem **yuyutsu** follows the **u-stem** declension (like *paśu*, but actually the long-ū stems like *guru* — more precisely, it follows the short **u-stem** pattern).\n\n**yuyutsavaḥ** — the ending **-avaḥ** corresponds to the nominative plural of short **u-stem** nouns (u-stems form nominative plural with **-avaḥ**).\n\n- **Case:** Nominative\n- **Number:** Plural\n\nAnswer: nominative plural",
+    "auto_pass": true
+  },
+  {
+    "question": "Which Aṣṭādhyāyī sūtra number is 'ād guṇaḥ'?",
+    "expected": "6.1.87",
+    "answer": "The sūtra 'ād guṇaḥ' is found in the Aṣṭādhyāyī at **6.1.87**.\n\nThis sūtra states that *a* (and *ā*) followed by a vowel undergoes *guṇa* substitution — it is a key sandhi rule governing *vṛddhi* and *guṇa* operations in vowel coalescence.\n\nAnswer: 6.1.87",
+    "auto_pass": true
+  },
+  {
+    "question": "Which Aṣṭādhyāyī sūtra number is 'eco'yavāyāvaḥ'?",
+    "expected": "6.1.78",
+    "answer": "The sūtra **eco'yavāyāvaḥ** is found in the Aṣṭādhyāyī. It teaches that the vowels **ec** (i.e., e, o, ai, au) are replaced by **ay, av, āy, āv** respectively before a vowel (i.e., in sandhi).\n\nThis sūtra is **6.1.78**.\n\nAnswer: 6.1.78",
+    "auto_pass": true
+  },
+  {
+    "question": "Which Aṣṭādhyāyī sūtra number is 'vṛddhir eci'?",
+    "expected": "6.1.88",
+    "answer": "The sūtra 'vṛddhir āt̲ aiC' is 1.1.1, and 'adeṅ guṇaḥ' is 1.1.2.\n\nLet me think carefully. The Aṣṭādhyāyī begins:\n\n1.1.1 — vṛddhir ādaiC\n1.1.2 — adeṅ guṇaḥ\n1.1.3 — iko guṇavṛddhi\n\nThe sūtra defining vṛddhi as the sounds ā, ai, au (the āT and aiC sounds) is 1.1.1: **vṛddhir ādaiC**.\n\nThe sūtra 'vṛddhir eci' — I need to reconsider. 'eci' refers to the sounds of the eC pratyāhāra (e, o, ai, au). This does not match 1.1.1.\n\nActually, I may be confusing this. Let me reconsider: 'vṛddhir āt aiC' — the standard first sūtra is **vṛddhir ādaiC** (1.1.1).\n\nI am not confident that 'vṛddhir eci' is a standard Aṣṭādhyāyī sūtra as stated. The actual sūtra is **vṛddhir ādaiC** at 1.1.1. The phrasing 'vṛddhir eci' does not correspond to a sūtra I can precisely identify with confidence.\n\nAnswer: 1.1.1",
+    "auto_pass": false
+  },
+  {
+    "question": "Which Aṣṭādhyāyī sūtra number is 'stoḥ ścunā ścuḥ'?",
+    "expected": "8.4.40",
+    "answer": "The sūtra 'stoḥ ścunā ścuḥ' is found in the Aṣṭādhyāyī at:\n\nAnswer: 8.4.40",
+    "auto_pass": true
+  },
+  {
+    "question": "Name the specific subtype of tatpuruṣa (using the Sanskrit term for the case relationship) for rājapuruṣa.",
+    "expected": "ṣaṣṭhī",
+    "answer": "## Analysis of *rājapuruṣa*\n\n**Breaking down the compound:**\n- *rāja* (king) + *puruṣa* (man/servant)\n- Meaning: \"a man/servant *of* the king\"\n\n**Identifying the case relationship:**\n\nThe relationship between the two members is one of **possession/belonging** — the man belongs to the king. This is expressed by the **genitive case** (ṣaṣṭhī) in the uncompounded form: *rājñaḥ puruṣaḥ* (\"the man of the king\").\n\nTherefore, this is a **ṣaṣṭhī-tatpuruṣa** — a tatpuruṣa compound where the prior member stands in a genitive relationship to the final member.\n\nAnswer: ṣaṣṭhītatpuruṣa",
+    "auto_pass": false
+  },
+  {
+    "question": "Name the compound type (Sanskrit term) of mahābāhu (one with mighty arms).",
+    "expected": "bahuvrīhi",
+    "answer": "I need to analyze the compound **mahābāhu** (महाबाहु).\n\n**Analysis:**\n- mahā = great/mighty\n- bāhu = arm(s)\n- Meaning: \"one with mighty arms\" (an epithet describing a person)\n\nThe compound does not simply mean \"mighty arm\" (which would be a straightforward karmadhāraya or tatpuruṣa). Instead, it means **\"one who has mighty arms\"** — the referent is a person who *possesses* the quality described. The compound refers to something outside itself (an external possessor).\n\nThis is a **bahuvrīhi** (exocentric/possessive compound), where the whole compound functions as an adjective meaning \"he whose arms are mighty.\"\n\n- It is specifically a **karmadhāraya bahuvrīhi** at the internal level (mahā modifies bāhu as an adjective), but the compound type overall is **bahuvrīhi**.\n\nAnswer: bahuvrīhi",
+    "auto_pass": true
+  }
+]
