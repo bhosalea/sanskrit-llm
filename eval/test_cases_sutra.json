@@ -1,0 +1,10 @@
+﻿[
+  {"question": "Which Aṣṭādhyāyī sūtra number is 'akaḥ savarṇe dīrghaḥ'?", "expected": "6.1.101"},
+  {"question": "Which Aṣṭādhyāyī sūtra number is 'iko guṇavṛddhī'?", "expected": "1.1.3"},
+  {"question": "Which Aṣṭādhyāyī sūtra number is 'ato guṇe'?", "expected": "6.1.97"},
+  {"question": "Which Aṣṭādhyāyī sūtra number is 'ekaḥ pūrvaparayoḥ'?", "expected": "6.1.84"},
+  {"question": "Which Aṣṭādhyāyī sūtra number is 'tasya lopaḥ'?", "expected": "1.3.9"},
+  {"question": "Which Aṣṭādhyāyī sūtra number is 'halantyam'?", "expected": "1.3.3"},
+  {"question": "Which Aṣṭādhyāyī sūtra number is 'sasajuṣo ruḥ'?", "expected": "8.2.66"},
+  {"question": "Which Aṣṭādhyāyī sūtra number is 'vṛddhir eci'?", "expected": "6.1.88"}
+]

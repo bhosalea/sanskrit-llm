@@ -1,0 +1,58 @@
+[
+  {
+    "question": "Which Aṣṭādhyāyī sūtra number is 'akaḥ savarṇe dīrghaḥ'?",
+    "expected": "6.1.101",
+    "answer": "The sūtra **\"akaḥ savarṇe dīrghaḥ\"** (अकः सवर्णे दीर्घः) is found at **6.1.101** of the Aṣṭādhyāyī.\n\nThis is a key sandhi sūtra that states: *when an **ak** vowel (a, i, u, ṛ, ḷ) is followed by a savarṇa (homogeneous) vowel, the two are replaced by a single long (dīrgha) vowel.* For example:\n- **रам + अयति → रमायति** (a + a → ā)\n- **गिरि + ईश → गिरीश** (i + ī → ī)\n\nAnswer: 6.1.101",
+    "auto_pass": true,
+    "tools": true
+  },
+  {
+    "question": "Which Aṣṭādhyāyī sūtra number is 'iko guṇavṛddhī'?",
+    "expected": "1.1.3",
+    "answer": "The sūtra **'iko guṇavṛddhī'** (इको गुणवृद्धी) is found at:\n\n> **Aṣṭādhyāyī 1.1.3**\n\nThis is a **paribhāṣā** (meta-rule/interpretive rule). It defines the terms **guṇa** and **vṛddhi** with reference to **ik** vowels (i, u, ṛ, ḷ). Specifically, it states that the substitutes called *guṇa* and *vṛddhi* replace the *ik* vowels — meaning:\n- **guṇa** substitutes are: **a, e, o, ar, al**\n- **vṛddhi** substitutes are: **ā, ai, au, ār, āl**\n\nAnswer: 1.1.3",
+    "auto_pass": true,
+    "tools": true
+  },
+  {
+    "question": "Which Aṣṭādhyāyī sūtra number is 'ato guṇe'?",
+    "expected": "6.1.97",
+    "answer": "The sūtra **'ato guṇe'** (अतो गुणे) is found at **6.1.97** of the Aṣṭādhyāyī.\n\nThis sūtra deals with the rule that the *a* (short *a*) preceding a *guṇa* vowel merges with it — specifically, it is used in the context of **Pūrvarūpa** sandhi, where a preceding *a/ā* is absorbed when the following sound is a guṇa vowel, as part of the broader set of rules governing vowel coalescence (*savarṇadīrgha* and related operations).\n\nAnswer: 6.1.97",
+    "auto_pass": true,
+    "tools": true
+  },
+  {
+    "question": "Which Aṣṭādhyāyī sūtra number is 'ekaḥ pūrvaparayoḥ'?",
+    "expected": "6.1.84",
+    "answer": "The sūtra **\"ekaḥ pūrvaparayoḥ\"** (एकः पूर्वपरयोः) is found at **6.1.84** of the Aṣṭādhyāyī.\n\nThis is a key sandhi sūtra, meaning: **\"One (single sound) replaces both the prior and the following (sounds).\"** It establishes the fundamental principle that in Pāṇinian sandhi, a single substitute (*ādeśa*) takes the place of *both* the preceding and the following sounds together.\n\nAnswer: 6.1.84",
+    "auto_pass": true,
+    "tools": true
+  },
+  {
+    "question": "Which Aṣṭādhyāyī sūtra number is 'tasya lopaḥ'?",
+    "expected": "1.3.9",
+    "answer": "The sūtra **\"tasya lopaḥ\"** (तस्य लोपः) is found at:\n\n> **Aṣṭādhyāyī 1.3.9**\n\nThis sūtra means **\"there is lopa (elision/deletion) of it (the it-markers / anubandhas)\"**, establishing the rule that the *it* (marker) elements are dropped/elided after they have served their purpose of indicating grammatical information.\n\nAnswer: 1.3.9",
+    "auto_pass": true,
+    "tools": true
+  },
+  {
+    "question": "Which Aṣṭādhyāyī sūtra number is 'halantyam'?",
+    "expected": "1.3.3",
+    "answer": "The sūtra **हलन्त्यम्** (*halantyam*) is found at **Aṣṭādhyāyī 1.3.3**.\n\nThis is one of Pāṇini's foundational **anubandha (इत्-संज्ञा)** sūtras. It states that the **final consonant (hal)** of a grammatical element is designated as **'it'** (an indicatory marker), meaning it is not part of the actual grammatical form but serves a technical purpose in Pāṇinian grammar.\n\nAnswer: 1.3.3",
+    "auto_pass": true,
+    "tools": true
+  },
+  {
+    "question": "Which Aṣṭādhyāyī sūtra number is 'sasajuṣo ruḥ'?",
+    "expected": "8.2.66",
+    "answer": "The sūtra **ससजुषो रुः** (*sasajuṣo ruḥ*) is found at:\n\n> **Aṣṭādhyāyī 8.2.66**\n\nThis sūtra prescribes the substitution of **ruḥ** (र् followed by a visarga-like sound) in place of the final **s** (sibilant) of a word, with the exception of the word *sajuṣ*. It is a foundational rule for the treatment of final *-s* in Sanskrit sandhi.\n\nAnswer: 8.2.66",
+    "auto_pass": true,
+    "tools": true
+  },
+  {
+    "question": "Which Aṣṭādhyāyī sūtra number is 'vṛddhir eci'?",
+    "expected": "6.1.88",
+    "answer": "The sūtra **vṛddhir eci** (वृद्धिरेचि) is found at **Aṣṭādhyāyī 6.1.88**.\n\nThis sūtra states that **vṛddhi** (the vowels **ā, ai, au**) replaces the preceding vowel when an **ec** vowel (**e, o, ai, au**) follows, as part of the rules governing vowel sandhi (specifically, the substitution that occurs in certain coalescence contexts).\n\nAnswer: 6.1.88",
+    "auto_pass": true,
+    "tools": true
+  }
+]

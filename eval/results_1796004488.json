@@ -1,0 +1,58 @@
+[
+  {
+    "question": "Which Aṣṭādhyāyī sūtra number is 'akaḥ savarṇe dīrghaḥ'?",
+    "expected": "6.1.101",
+    "answer": "The sūtra **अकः सवर्णे दीर्घः** (*akaḥ savarṇe dīrghaḥ*) is found at **6.1.101** of the Aṣṭādhyāyī.\n\nThis is a key sandhi sūtra that states: **\"When an *ak* vowel (a, i, u, ṛ, ḷ) is followed by a homogeneous (*savarṇa*) vowel, the two are replaced by a single long vowel.\"** For example, *राम + अयन = रामायण* (rāma + ayana = rāmāyaṇa), where *a + a → ā*.\n\nAnswer: 6.1.101",
+    "auto_pass": true,
+    "tools": true
+  },
+  {
+    "question": "Which Aṣṭādhyāyī sūtra number is 'iko guṇavṛddhī'?",
+    "expected": "1.1.3",
+    "answer": "The sūtra **इको गुणवृद्धी** (*iko guṇavṛddhī*) is found at **1.1.3** of the Aṣṭādhyāyī.\n\nThis is a paribhāṣā (meta-rule) sūtra that defines the terms *guṇa* and *vṛddhi*: the substitutes of the vowels *ik* (i, u, ṛ, ḷ) are called *guṇa* (e, o, ar, al) and *vṛddhi* (ai, au, ār, āl) respectively, whenever those terms are used elsewhere in the grammar.\n\nAnswer: 1.1.3",
+    "auto_pass": true,
+    "tools": true
+  },
+  {
+    "question": "Which Aṣṭādhyāyī sūtra number is 'ato guṇe'?",
+    "expected": "6.1.97",
+    "answer": "The sūtra **'ato guṇe'** (अतो गुणे) is found at **6.1.97** of the Aṣṭādhyāyī.\n\nThis sūtra deals with the rule that the *a* (short *a*) and the following *guṇa* vowel merge into a single *guṇa* vowel — it is applied in the context of **pūrvarūpa** (prior form) substitution, specifying that when *a* is followed by a *guṇa* vowel (*a*, *e*, or *o*), they coalesce.\n\nAnswer: 6.1.97",
+    "auto_pass": true,
+    "tools": true
+  },
+  {
+    "question": "Which Aṣṭādhyāyī sūtra number is 'ekaḥ pūrvaparayoḥ'?",
+    "expected": "6.1.84",
+    "answer": "The sūtra **\"ekaḥ pūrvaparayoḥ\"** (एकः पूर्वपरयोः) is found at **6.1.84** of the Aṣṭādhyāyī.\n\nThis is a key saṃdhi sūtra meaning **\"one (substitution) replaces both the prior and the following (sounds)\"** — establishing that in Pāṇinian grammar, when a sandhi substitution occurs, the single replacement stands in place of *both* the preceding and following elements (pūrva and para).\n\nAnswer: 6.1.84",
+    "auto_pass": true,
+    "tools": true
+  },
+  {
+    "question": "Which Aṣṭādhyāyī sūtra number is 'tasya lopaḥ'?",
+    "expected": "1.3.9",
+    "answer": "The sūtra **'tasya lopaḥ'** (तस्य लोपः) is found at **Aṣṭādhyāyī 1.3.9**.\n\nThis sūtra means \"there is lopa (elision/disappearance) of that (i.e., the it markers — anubandhas).\" It establishes that the indicatory letters (called *it*) used by Pāṇini in his grammatical notation are dropped/elided and do not appear in the actual derived form.\n\nAnswer: 1.3.9",
+    "auto_pass": true,
+    "tools": true
+  },
+  {
+    "question": "Which Aṣṭādhyāyī sūtra number is 'halantyam'?",
+    "expected": "1.3.3",
+    "answer": "The sūtra **हलन्त्यम्** (*halantyam*) is found at **Aṣṭādhyāyī 1.3.3**.\n\nThis sūtra states that the final consonant (*hal*) of a Pāṇinian grammatical term (an *upadeśa*) is designated as **it** (an indicatory letter) and is thus not part of the actual grammatical element — it is used only as a marker to convey additional grammatical information.\n\nAnswer: 1.3.3",
+    "auto_pass": true,
+    "tools": true
+  },
+  {
+    "question": "Which Aṣṭādhyāyī sūtra number is 'sasajuṣo ruḥ'?",
+    "expected": "8.2.66",
+    "answer": "The sūtra **ससजुषो रुः** (*sasajuṣo ruḥ*) is found at:\n\n> **Aṣṭādhyāyī 8.2.66**\n\nThis is a well-known sūtra that prescribes the substitution of **ruḥ** (i.e., the phoneme *r* with visarga potential) in place of the final *s* of a word, and also after the word *sajuṣ*. It plays a central role in visarga sandhi rules in Pāṇinian grammar.\n\nAnswer: 8.2.66",
+    "auto_pass": true,
+    "tools": true
+  },
+  {
+    "question": "Which Aṣṭādhyāyī sūtra number is 'vṛddhir eci'?",
+    "expected": "6.1.88",
+    "answer": "The sūtra **वृद्धिरेचि** (*vṛddhir eci*) is found at **6.1.88** in the Aṣṭādhyāyī.\n\nThis sūtra states that **vṛddhi** (the vowels *ā*, *ai*, *au*) replaces the preceding vowel when an **ec** vowel (*e*, *o*, *ai*, *au*) follows — a key rule governing vowel sandhi (substitution).\n\nAnswer: 6.1.88",
+    "auto_pass": true,
+    "tools": true
+  }
+]

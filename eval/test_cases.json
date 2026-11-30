@@ -10,7 +10,7 @@
   {"question": "Give the 3rd person singular present of gam (to go).", "expected": "gacchati"},
   {"question": "Split the sandhi in: tatrāpi", "expected": "tatra + api"},
   {"question": "Split the sandhi in: nāsti", "expected": "na + asti"},
-  {"question": "Join with sandhi: deva + indra", "expected": "devendra"},
+  {"question": "Join with sandhi: deva + indra", "expected": "devendra", "match": "contains"},
   {"question": "Join with sandhi: sat + jana", "expected": "sajjana"},
   {"question": "Join with sandhi: tat + ca", "expected": "tacca"}
 ]

@@ -1,0 +1,602 @@
+[
+  {
+    "question": "Give the perfect 3rd person singular (parasmaipada) of gam.",
+    "expected": "jagāma",
+    "answer": "The root **gam** (to go) forms its perfect by reduplication.\n\n**Formation:**\n- Reduplicated syllable: the initial **g** reduplicates; **a** in the reduplication syllable becomes **a** (short), giving **ja** (the reduplicating consonant uses **j** for **g** — actually, **g** reduplicates as **g** → **j** is not standard here; **g** simply reduplicates as **g**, but the vowel in the reduplication syllable is **a**).\n\nLet me be careful:\n\n- Root: **gam**\n- Reduplication: initial consonant **g** is retained as **g** (no change needed); the reduplicating vowel is **a** → **ga**\n- Perfect stem: **ga** + **gam** → with the strong grade and the nasal dropping in the perfect, the root **gam** in the perfect 3sg. parasmaiapada uses the ending **-a**.\n- The root vowel takes **guṇa** (a → a, no change): **gam** → strong form **gam**, but in perfect 3sg., the nasal is often dropped.\n\nThe well-known form is:\n\n**jagāma** (3rd singular perfect, parasmaipada)\n\n- **ja** (reduplication, with **a** lengthened in the root syllable)\n- **gā** (root with lengthened vowel **ā**, nasal **m** dropped before the ending)\n- **-a** (3sg. perfect active ending)\n\nAnswer: jagāma",
+    "auto_pass": true,
+    "pass_rate": "5/5",
+    "tools": true,
+    "runs": [
+      {
+        "answer": "The root **gam** (to go) forms its perfect by reduplication.\n\n- Reduplication: **ga** → reduced to **ja** (g → j, and the vowel **a** is used; actually the reduplicated syllable uses **j** for **g**, giving **ja**)\n- Root with lengthened vowel in the strong form: **gām** → actually the perfect stem is **jagām**\n- 3rd person singular perfect parasmaipada: **jagāma**\n\nThe reduplicated syllable is **ja** (the initial consonant g reduplicates as j, with short a), and the root vowel is lengthened to **ā** in the singular perfect (strong grade).\n\nAnswer: jagāma",
+        "pass": true
+      },
+      {
+        "answer": "The root **gam** (to go) forms its perfect by reduplication.\n\n- Reduplication: The initial **g** reduplicates; the vowel **a** in the reduplicated syllable becomes **a** (short), giving **ja** (the reduplication uses **j** for **g**, and the vowel weakens — actually the reduplicated consonant of **g** is **g→j** is not standard; let me work carefully).\n\n**Step by step:**\n\n1. Root: **gam**\n2. Reduplication: initial consonant **g** → reduplicated as **j** (gutturals reduce to their palatal counterpart in reduplication: **g → j**). Vowel of reduplication syllable: **a**.\n3. Reduplicated syllable: **ja**\n4. Strong stem (3rd sg. uses the strong/full grade): **jagām** (lengthened **ā** in the strong form)\n5. Ending for 3rd person singular parasmaipada perfect: **a**\n\nSo: **ja + gām + a = jagāma**\n\nAnswer: jagāma",
+        "pass": true
+      },
+      {
+        "answer": "The root **gam** (to go) forms its perfect by reduplication.\n\n**Formation:**\n- Reduplicated syllable: **ja** (g → j, with vowel a)\n- Root vowel **a** strengthens to **a** (the perfect 3sg. parasmaipada ending is **a**)\n- The root **gam** in the perfect drops the nasal: **gm** → with strengthening → **gām**\n- Full form: **ja** + **gām** + **a** = **jagāma**\n\nAnswer: jagāma",
+        "pass": true
+      },
+      {
+        "answer": "The root **gam** (to go) forms its perfect by reduplication.\n\n- Reduplicated syllable: **ja** (g → j, a retained, shortened)\n- Root with *guṇa* of the vowel: the **a** of **gam** lengthens/strengthens; the **m** is retained\n- The 3rd person singular parasmaipada perfect ending is **a**\n\nThe form is built as: **ja** + **gām** + **a** → **jagāma**\n\nAnswer: jagāma",
+        "pass": true
+      },
+      {
+        "answer": "The root **gam** (to go) forms its perfect by reduplication.\n\n**Formation:**\n- Reduplicated syllable: the initial **g** reduplicates; **a** in the reduplication syllable becomes **a** (short), giving **ja** (the reduplicating consonant uses **j** for **g** — actually, **g** reduplicates as **g** → **j** is not standard here; **g** simply reduplicates as **g**, but the vowel in the reduplication syllable is **a**).\n\nLet me be careful:\n\n- Root: **gam**\n- Reduplication: initial consonant **g** is retained as **g** (no change needed); the reduplicating vowel is **a** → **ga**\n- Perfect stem: **ga** + **gam** → with the strong grade and the nasal dropping in the perfect, the root **gam** in the perfect 3sg. parasmaiapada uses the ending **-a**.\n- The root vowel takes **guṇa** (a → a, no change): **gam** → strong form **gam**, but in perfect 3sg., the nasal is often dropped.\n\nThe well-known form is:\n\n**jagāma** (3rd singular perfect, parasmaipada)\n\n- **ja** (reduplication, with **a** lengthened in the root syllable)\n- **gā** (root with lengthened vowel **ā**, nasal **m** dropped before the ending)\n- **-a** (3sg. perfect active ending)\n\nAnswer: jagāma",
+        "pass": true
+      }
+    ]
+  },
+  {
+    "question": "Give the perfect 3rd person singular (parasmaipada) of dṛś.",
+    "expected": "dadarśa",
+    "answer": "The root **dṛś** (to see) forms its perfect using the reduplication pattern. \n\nThe perfect of **dṛś** is from the root **darś** (the guṇa grade). The reduplicated perfect stem is formed by reduplicating with **da** → but reduplication of **dṛś**: the initial consonant is **d**, the vowel in reduplication syllable uses the short form.\n\nReduplication: **d** + short vowel → **da** (since ṛ reduplicates as **a**), giving **da-darś-** .\n\nThe 3rd singular perfect parasmaipada ending is **-a**.\n\nSo: **da + darś + a** → **dadarśa**\n\nAnswer: dadarśa",
+    "auto_pass": true,
+    "pass_rate": "5/5",
+    "tools": true,
+    "runs": [
+      {
+        "answer": "The root **dṛś** (to see) forms its perfect using the reduplication pattern. \n\nThe perfect of **dṛś** is from the root that becomes **dadarśa** in 3rd person singular parasmaipada perfect.\n\n- Reduplication: the initial consonant **d** reduplicates, and the vowel used in reduplication is **a** (since the root vowel is **ṛ**, which corresponds to **a** in reduplication).\n- Reduplicated syllable: **da-**\n- Root with strengthening (guṇa of ṛ → ar): **darś**\n- Together: **da-darś-a**\n\nAnswer: dadarśa",
+        "pass": true
+      },
+      {
+        "answer": "The root **dṛś** (to see) forms its perfect using the reduplication pattern. \n\nThe perfect of **dṛś** (parasmaipada, 3rd person singular) is **dadarśa**.\n\n- Reduplication: the initial consonant **d** is used for reduplication (the sibilant/palatal **ś** is not used), giving **da-**\n- The root vowel **ṛ** is strengthened to **guṇa** → **ar** (vṛddhi would give **ār**, but guṇa gives **ar**)\n- So: **da** + **darś** + **a** = **dadarśa**\n\nAnswer: dadarśa",
+        "pass": true
+      },
+      {
+        "answer": "The root **dṛś** (to see) forms its perfect using the reduplication pattern. \n\nThe perfect of **dṛś** (parasmaipada) is built as follows:\n\n- Root: dṛś\n- In the perfect, this root uses the stem **dadarś** (strong grade with guṇa of the vowel, and reduplication with **da-**)\n- 3rd person singular perfect parasmaipada ending: **-a**\n\nThe reduplicated syllable: **da** (the initial consonant **d** is used for reduplication... wait — the root is **dṛś**, initial consonant is **d**).\n\nActually, the root is **dṛś**, initial consonant **d**, so the reduplication syllable is **da**, and the root vowel **ṛ** takes guṇa → **ar** (in the strong stem).\n\n- Strong stem: **da** + **darś** = **dadarś**\n- 3rd sg. perfect parasmaipada: **dadarśa**\n\nAnswer: dadarśa",
+        "pass": true
+      },
+      {
+        "answer": "The root **dṛś** (to see) forms its perfect using the reduplication pattern. \n\nThe perfect of **dṛś** is from the root **darś** (the guṇa grade is used in the perfect). \n\nReduplication: The initial consonant **d** reduplicates. Since **dṛ** begins with **d** and contains **ṛ**, the reduplicated syllable uses **da** (with the vowel weakened to **a**), giving **da-**.\n\nThe reduplicated perfect stem: **da + daṛś** → but we must apply the correct vowel grade. The perfect 3rd singular active uses the strong (guṇa) grade: **darś**.\n\nSo: **da-darś-a** → **dadarśa**\n\nThis is well attested in Sanskrit literature (e.g., in the Rāmāyaṇa and Mahābhārata).\n\nAnswer: dadarśa",
+        "pass": true
+      },
+      {
+        "answer": "The root **dṛś** (to see) forms its perfect using the reduplication pattern. \n\nThe perfect of **dṛś** is from the root **darś** (the guṇa grade). The reduplicated perfect stem is formed by reduplicating with **da** → but reduplication of **dṛś**: the initial consonant is **d**, the vowel in reduplication syllable uses the short form.\n\nReduplication: **d** + short vowel → **da** (since ṛ reduplicates as **a**), giving **da-darś-** .\n\nThe 3rd singular perfect parasmaipada ending is **-a**.\n\nSo: **da + darś + a** → **dadarśa**\n\nAnswer: dadarśa",
+        "pass": true
+      }
+    ]
+  },
+  {
+    "question": "Give the aorist 3rd person singular (parasmaipada) of kṛ.",
+    "expected": "akārṣīt",
+    "answer": "The root **kṛ** (to do/make) forms its aorist using the sigmatic (siC) aorist (s-aorist).\n\nThe s-aorist of **kṛ** in 3rd person singular parasmaipada:\n\nThe root kṛ before the aorist suffix **-s-** undergoes strengthening: kṛ → kar, then with the aorist suffix *-s-* and the augment *a-*:\n\na + kar + ṣ + ī + t → **akārṣīt**\n\n(The vowel is lengthened and the sibilant becomes **ṣ** due to the preceding **r**, following the ruki rule; the ending is **-īt** for the 3rd singular.)\n\nAnswer: akārṣīt",
+    "auto_pass": true,
+    "pass_rate": "5/5",
+    "tools": true,
+    "runs": [
+      {
+        "answer": "The root **kṛ** (to do/make) forms its aorist using the sigmatic (siṣ) aorist or, more commonly in classical usage, the **s-aorist** (with the root taking the form **kār** or through the **iṭ**-less root).\n\nActually, let me be precise. The root **kṛ** forms the **root aorist** (athematic) in Vedic, but in Classical Sanskrit the relevant form is the **s-aorist**.\n\nFor the s-aorist of **kṛ**:\n- Root kṛ → before **s**, the root vowel is strengthened (guṇa): **kar**\n- Adding aorist suffix **-s**: **kar + s + ī + t** (with augment **a-**)\n- **a + kār + ṣ + ī + t** — here the root takes vṛddhi before the sibilant in the s-aorist\n\nThe 3rd person singular parasmaipada s-aorist of **kṛ** is:\n\n**akārṣīt**\n\n(a + kār + ṣ + ī + t, where ṣ results from retroflexion of s after the vowel ā + r)\n\nAnswer: akārṣīt",
+        "pass": true
+      },
+      {
+        "answer": "The root **kṛ** (to do/make) forms its aorist using the sigmatic (siṣ) aorist or the root aorist. The standard aorist (s-aorist / iṣ-aorist) for **kṛ** in the 3rd person singular parasmaipada is:\n\nThe root kṛ takes the aorist with the suffix *-s-*, with guṇa of the root: **kar** + **ṣ**+**īt** (the iṭ augment is added) → **akārṣīt**, with the augment **a-** prefixed.\n\n**akārṣīt**\n\nAnswer: akārṣīt",
+        "pass": true
+      },
+      {
+        "answer": "The root **kṛ** (to do/make) forms its aorist using the sigmatic aorist (s-aorist / iṣ-aorist is not used here; rather, it uses the **root aorist** or **a-aorist**).\n\nActually, let me be precise. The root **kṛ** forms a **sigmatic aorist** (specifically the **sa**-aorist or **iṣ**-aorist? No—let me reconsider carefully).\n\nThe root **kṛ** (√kṛ, class 8) uses the **root aorist** in Vedic, but in Classical Sanskrit the standard aorist is the **a-aorist** type... \n\nLet me be careful: √kṛ forms an **aorist** of the **s-aorist** type. The 3sg. parasmaipada is:\n\n- Root: **kṛ** → before **s**, kṛ + s → **kār** (guṇa/vṛddhi) → **akārṣīt**\n\nThe vṛddhi of **ṛ** → **ār**, with the **īṭ** augment:\n\n**a + kār + ṣ + īt** = **akārṣīt**\n\nAnswer: akārṣīt",
+        "pass": true
+      },
+      {
+        "answer": "The root **kṛ** (to do/make) forms its aorist using the sigmatic aorist (s-aorist) in the parasmaipada.\n\nThe 3rd person singular parasmaipada aorist of **kṛ** is formed as follows:\n\n- Augment: **a-**\n- Root: **kṛ** → before **-s-** aorist suffix, **kṛ** strengthens to **kar** (guṇa)\n- Aorist suffix: **-s-**\n- 3rd sg. ending: **-īt** (the **ī**-strengthened form used after consonant clusters)\n\nSo: **a + kar + s + īt** → **akārṣīt**\n\nAnswer: akārṣīt",
+        "pass": true
+      },
+      {
+        "answer": "The root **kṛ** (to do/make) forms its aorist using the sigmatic (siC) aorist (s-aorist).\n\nThe s-aorist of **kṛ** in 3rd person singular parasmaipada:\n\nThe root kṛ before the aorist suffix **-s-** undergoes strengthening: kṛ → kar, then with the aorist suffix *-s-* and the augment *a-*:\n\na + kar + ṣ + ī + t → **akārṣīt**\n\n(The vowel is lengthened and the sibilant becomes **ṣ** due to the preceding **r**, following the ruki rule; the ending is **-īt** for the 3rd singular.)\n\nAnswer: akārṣīt",
+        "pass": true
+      }
+    ]
+  },
+  {
+    "question": "Give the aorist 3rd person singular (parasmaipada) of gam.",
+    "expected": "agamat",
+    "answer": "The root **gam** (to go) forms its aorist using the **root aorist** (with *a*-augment), specifically the **s-aorist** ... \n\nActually, let me be precise. The root **gam** forms an **a-aorist** (sigmatic or root type). The standard aorist of **gam** in 3rd person singular parasmaipada is:\n\nThe augment **a-** is prefixed, and the root undergoes changes. The root aorist of **gam** gives:\n\n**a + gam** → **agamat** (this is actually imperfect of a present stem... let me reconsider).\n\nFor **gam**, the aorist is the **root aorist**: the 3rd singular parasmaipada uses the ending **-īt** after the augment and root. Specifically:\n\n**a + gam + īt** → **agamīt** — but this is not the standard form cited.\n\nThe commonly cited form is **agamat**, but that is the imperfect. The true aorist of √gam is formed as a **root aorist**: **agān** (3rd sg. parasmaipada), following the pattern where the nasal is retained and the form becomes **a + gā + t** → actually **agāt** or **agān**.\n\nThe 3rd person singular parasmaipada aorist of √gam is **agāt** (root aorist, with lengthening of the vowel, nasal dropped).\n\nAnswer: agāt",
+    "auto_pass": false,
+    "pass_rate": "3/5",
+    "tools": true,
+    "runs": [
+      {
+        "answer": "The root **gam** (to go) forms its aorist using the **root aorist** (or more precisely, the **a-aorist** with special treatment).\n\nFor **gam**, the aorist 3rd person singular parasmaipada is formed as follows:\n\n- The root **gam** undergoes **samprasāraṇa**: gam → gm → **gam** ... actually, the aorist of √gam uses the sigmatic aorist or the root aorist.\n\nLet me be precise: √gam forms a **root aorist**. The 3rd sg. parasmaipada is:\n\n**a + gam + t** → with the root reduced / treated: **agamat** — but that is imperfect.\n\nThe **aorist** (liṅ/luṅ) of √gam (root aorist, luṅ): **agamat** — however, this identical form serves as both imperfect and aorist for some roots.\n\nMore precisely, √gam forms the aorist 3rd sg. parasmaipada as **agamat** (root aorist, identical in form to the imperfect for this root, with augment a- + gam + a + t).\n\nAnswer: agamat",
+        "pass": true
+      },
+      {
+        "answer": "The root **gam** (to go) forms its aorist using the **root aorist** (with *a*-augment), specifically the **s-aorist** ... \n\nActually, let me be precise. The root **gam** forms an **a-aorist** (sigmatic or root type). The standard aorist of **gam** in 3rd person singular parasmaipada is:\n\nThe augment **a-** is prefixed, and the root undergoes changes. The root aorist of **gam** gives:\n\n**a + gam** → **agamat** (this is actually imperfect of a present stem... let me reconsider).\n\nFor **gam**, the aorist is the **root aorist**: the 3rd singular parasmaipada uses the ending **-īt** after the augment and root. Specifically:\n\n**a + gam + īt** → **agamīt** — but this is not the standard form cited.\n\nThe commonly cited form is **agamat**, but that is the imperfect. The true aorist of √gam is formed as a **root aorist**: **agān** (3rd sg. parasmaipada), following the pattern where the nasal is retained and the form becomes **a + gā + t** → actually **agāt** or **agān**.\n\nThe 3rd person singular parasmaipada aorist of √gam is **agāt** (root aorist, with lengthening of the vowel, nasal dropped).\n\nAnswer: agāt",
+        "pass": false
+      },
+      {
+        "answer": "The root **gam** (to go) forms its aorist using the **root aorist** (or more precisely, the **a-aorist** with the sigmatic/non-sigmatic pattern). \n\nFor **gam**, the aorist is formed as follows: the root undergoes strengthening/modification. The aorist of **gam** uses the form with the prefix **a-** and the root appears as **agam-**, with the 3rd person singular parasmaipada ending **-t** (the athematic root aorist ending, with the augment).\n\nThe 3rd person singular parasmaipada aorist of √**gam** is:\n\n**agamat** — derived as augment **a-** + root **gam** + ending **-at** (thematic aorist, the *a*-aorist / thematic type).\n\nAnswer: agamat",
+        "pass": true
+      },
+      {
+        "answer": "The root **gam** (to go) forms its aorist using the **root aorist** (or more precisely, the **a-aorist** with a specific stem).\n\nFor **gam**, the aorist is formed as follows:\n\nThe root aorist of **gam** uses the form **agamat** — however, this is actually the imperfect. Let me reconsider carefully.\n\nThe aorist of **gam** belongs to the **root aorist** type. The 3rd singular parasmaipada aorist is formed:\n\nAugment **a-** + root **gam** + ending **-īt** ... \n\nActually, let me be precise. The root **gam** forms its aorist as a **root aorist**: **a + gam + t** → with the root reduced, the form attested is **agān** (from **a + gā + n**, using the lengthened root **gā**).\n\nThe 3rd person singular parasmaipada aorist of **gam** is **agāt** (from root **gā**, the samprasāraṇa/lengthened form used in the aorist paradigm).\n\nAnswer: agāt",
+        "pass": false
+      },
+      {
+        "answer": "The root **gam** (to go) forms its aorist using the **root aorist** (with the sigmatic or root type). For **gam**, the aorist is formed with the type called the **\"a-aorist\"** (root aorist, type 1).\n\nThe aorist of **gam** is built on the stem **agam-**, and in the 3rd person singular parasmaipada, the ending is **-at** (with augment **a-**):\n\n**a + gam + at** → **agamat**\n\nAnswer: agamat",
+        "pass": true
+      }
+    ]
+  },
+  {
+    "question": "Give the simple future 3rd person singular (parasmaipada) of bhū.",
+    "expected": "bhaviṣyati",
+    "answer": "The root **bhū** (to be) forms its simple future by adding the future suffix **-sya-** to the root (with **guṇa** strengthening: **bhū → bho**, then **bhaviṣya-**), followed by the parasmaipada personal endings.\n\nFor the 3rd person singular parasmaipada, the ending is **-ti**.\n\nThus: **bhaviṣya** + **ti** = **bhaviṣyati**\n\nAnswer: bhaviṣyati",
+    "auto_pass": true,
+    "pass_rate": "5/5",
+    "tools": true,
+    "runs": [
+      {
+        "answer": "The root **bhū** (to be) forms its simple future by adding the future suffix **-sya-** to the strengthened root, giving **bhaviṣya-**, then adding the parasmaipada 3rd person singular ending **-ti**.\n\n**bhaviṣyati** — \"He/she/it will be.\"\n\nAnswer: bhaviṣyati",
+        "pass": true
+      },
+      {
+        "answer": "The root **bhū** (to be) forms the simple future by adding the suffix **-sya-** to the root (with **guṇa** strengthening, giving **bho-**, then combining: **bho + sya → bhaviṣya-**), and then adding the parasmaipada personal endings.\n\nFor the 3rd person singular, the ending is **-ti**.\n\nThus: **bhaviṣya + ti = bhaviṣyati**\n\nAnswer: bhaviṣyati",
+        "pass": true
+      },
+      {
+        "answer": "The root **bhū** (to be) forms its simple future by adding the future suffix **-sya-** to the strengthened root, giving **bhaviṣya-**, then adding the parasmaipada 3rd person singular ending **-ti**.\n\nThe form is: **bhaviṣya + ti = bhaviṣyati**\n\nAnswer: bhaviṣyati",
+        "pass": true
+      },
+      {
+        "answer": "The root **bhū** (to be) forms its simple future by adding the future suffix **-sya-** to the strengthened root, plus the personal endings (parasmaipada).\n\n- Root: **bhū**\n- Strengthened root (guṇa not applicable here; the root takes **vṛddhi** before **-sya**): **bhū** → **bho** + **-sya-** ... \n\nLet me be precise: The future stem is formed as **bha-vi-ṣya-** (with the connecting vowel **i**):\n- bhū + i + ṣya → **bhaviṣya**\n\nThird person singular parasmaipada ending: **-ti**\n\nSo: **bhaviṣya + ti** = **bhaviṣyati**\n\nAnswer: bhaviṣyati",
+        "pass": true
+      },
+      {
+        "answer": "The root **bhū** (to be) forms its simple future by adding the future suffix **-sya-** to the root (with **guṇa** strengthening: **bhū → bho**, then **bhaviṣya-**), followed by the parasmaipada personal endings.\n\nFor the 3rd person singular parasmaipada, the ending is **-ti**.\n\nThus: **bhaviṣya** + **ti** = **bhaviṣyati**\n\nAnswer: bhaviṣyati",
+        "pass": true
+      }
+    ]
+  },
+  {
+    "question": "Give the periphrastic future 3rd person singular of kṛ.",
+    "expected": "kartā",
+    "answer": "The periphrastic future is formed by adding the suffix **-tā** (nominative singular of the action noun in **-tṛ**) to the verbal root, with the auxiliary verb **as** (\"to be\") for 2nd and 1st persons (omitted in 3rd person).\n\nFor the root **kṛ** (8th class), the agent noun stem is **kar-tṛ**, giving the nominative singular **kartā**.\n\nIn the 3rd person singular, no auxiliary verb is used; the form stands alone.\n\nAnswer: kartā",
+    "auto_pass": true,
+    "pass_rate": "5/5",
+    "tools": true,
+    "runs": [
+      {
+        "answer": "The periphrastic future (perichrastic future) is formed by adding the suffix **-tā** (nominative singular of the action noun in **-tṛ**) to the verbal root, combined with the auxiliary verb **as** \"to be.\"\n\nFor the root **kṛ** (to do/make):\n\n- The stem is **kar-tṛ** (agent noun: \"one who will do\")\n- Nominative singular: **kartā**\n- For 3rd person singular, the auxiliary **as** is in 3rd person singular present: **asti**, but in the periphrastic future, the 3rd person singular uses **kartā** alone (without the auxiliary, which is omitted in 3rd person).\n\nSo the 3rd person singular periphrastic future of **kṛ** is simply **kartā**.\n\nAnswer: kartā",
+        "pass": true
+      },
+      {
+        "answer": "The periphrastic future is formed by adding the suffix **-tā** (from the noun in **-tṛ**) to the verbal root, with the appropriate form of the verb **as** (to be) for persons other than 3rd singular — but in the **3rd person singular**, the auxiliary verb is **omitted** (or understood), and the form stands alone.\n\nFor the root **kṛ** (to do/make):\n\nThe agent noun stem is **kar-tṛ**, and the nominative singular (masculine, as default) is **kar-tā**.\n\nIn the periphrastic future, 3rd person singular simply uses this nominative form without an auxiliary:\n\n**kartā**\n\nAnswer: kartā",
+        "pass": true
+      },
+      {
+        "answer": "The periphrastic future is formed with the agent noun (using the suffix **-tṛ**) in the nominative singular, combined with the auxiliary verb **as** (to be) in the future, though in the 3rd person the auxiliary is typically omitted.\n\nFor the root **kṛ** (to do/make):\n\nThe agent noun stem is **kartṛ**, and the nominative singular is **kartā**.\n\nIn the periphrastic future, 3rd person singular, the auxiliary **as** is omitted, leaving just:\n\n**kartā**\n\nAnswer: kartā",
+        "pass": true
+      },
+      {
+        "answer": "The periphrastic future is formed by adding the suffix **-tā** (nominative singular of the action noun) to the verbal root (via the same connecting vowel as the infinitive), and then combining it with the present tense of **as** (\"to be\") for all persons except 3rd singular, where the auxiliary is dropped.\n\nFor **kṛ**:\n- The stem is **kar-** + **-tā** → **kartā**\n- In 3rd person singular, the auxiliary (*asti*) is omitted.\n\nSo the periphrastic future 3rd person singular of **kṛ** is simply **kartā**.\n\nAnswer: kartā",
+        "pass": true
+      },
+      {
+        "answer": "The periphrastic future is formed by adding the suffix **-tā** (nominative singular of the action noun in **-tṛ**) to the verbal root, with the auxiliary verb **as** (\"to be\") for 2nd and 1st persons (omitted in 3rd person).\n\nFor the root **kṛ** (8th class), the agent noun stem is **kar-tṛ**, giving the nominative singular **kartā**.\n\nIn the 3rd person singular, no auxiliary verb is used; the form stands alone.\n\nAnswer: kartā",
+        "pass": true
+      }
+    ]
+  },
+  {
+    "question": "Give the present passive 3rd person singular of kṛ.",
+    "expected": "kriyate",
+    "answer": "The root **kṛ** (to do/make) belongs to the 8th gaṇa (tanādi). To form the present passive, we use the passive stem, which is formed by adding **ya** to the (weakened) root, and then adding the ātmanepada endings.\n\nFor **kṛ**: the root before **ya** appears as **kriy** (kṛ + ya → kriyate, with the vowel ṛ becoming ri before y).\n\n- Root: **kṛ**\n- Passive stem: **kriya-**\n- 3rd person singular present passive: **kriyate**\n\nAnswer: kriyate",
+    "auto_pass": true,
+    "pass_rate": "5/5",
+    "tools": true,
+    "runs": [
+      {
+        "answer": "The root **kṛ** (to do/make) belongs to the 8th gaṇa (tanādi). To form the present passive, we use the passive stem, which is formed by adding **ya** to the (weakened) root, with the ātmanepada endings.\n\nThe root **kṛ** weakens to **kṛ** (the vowel ṛ remains), giving the passive stem **kriya** (kṛ + ya, with samprasāraṇa-like shortening: kṛ → kri, then + ya → kriya).\n\nFor 3rd person singular present passive, the ending is **te**.\n\nSo: **kriya** + **te** = **kriyate**\n\nAnswer: kriyate",
+        "pass": true
+      },
+      {
+        "answer": "The root **kṛ** (to do/make) belongs to the 8th gaṇa (tanādi). To form the present passive, we use the passive stem, which is formed by adding **ya** to the (often strengthened) root, and then taking Ātmanepada endings.\n\nFor **kṛ**: the root before the passive suffix **ya** appears as **kriy** (the vowel ṛ becomes **ri** before **y**, giving **kriy**).\n\nSo the passive stem is **kriya-**.\n\nThe 3rd person singular Ātmanepada present ending is **te**.\n\n**kriya** + **te** = **kriyate**\n\nAnswer: kriyate",
+        "pass": true
+      },
+      {
+        "answer": "The root **kṛ** (to do/make) in the present passive is formed by adding the passive suffix **ya** to the root, with the root taking guṇa... actually, let me be precise.\n\nFor **kṛ**, the passive stem is formed as: **kṛ + ya** → **kriyate** (the root takes its **samprasāraṇa**-like form; actually **kṛ** before **ya** becomes **kri-** giving **kriyate**).\n\nSpecifically: **kṛ** + passive **ya** + **te** → **kṛ + ya + te** → **kriyate** (the **ṛ** before **y** becomes **ri** by the rule of **ṛ → ri** before **y**).\n\nAnswer: kriyate",
+        "pass": true
+      },
+      {
+        "answer": "The root **kṛ** (to do/make) belongs to the 8th class (tanādi/kryādi — actually 8th gaṇa, *tano*ti class).\n\nFor the **present passive**, we use the passive stem formed by adding **-ya-** to the (weakened) root, then taking Ātmanepada endings.\n\nThe root **kṛ** weakens to **kṛ** (already in its weak form). Adding the passive suffix **-ya-**: **kṛ + ya → kriyate** (with samprasāraṇa-like adjustment: the *ṛ* before *ya* yields **ri**, so **kriyate**).\n\nThe 3rd person singular present passive is:\n\n**kriyate** — \"it is done/made\"\n\nAnswer: kriyate",
+        "pass": true
+      },
+      {
+        "answer": "The root **kṛ** (to do/make) belongs to the 8th gaṇa (tanādi). To form the present passive, we use the passive stem, which is formed by adding **ya** to the (weakened) root, and then adding the ātmanepada endings.\n\nFor **kṛ**: the root before **ya** appears as **kriy** (kṛ + ya → kriyate, with the vowel ṛ becoming ri before y).\n\n- Root: **kṛ**\n- Passive stem: **kriya-**\n- 3rd person singular present passive: **kriyate**\n\nAnswer: kriyate",
+        "pass": true
+      }
+    ]
+  },
+  {
+    "question": "Give the causative present 3rd person singular of kṛ.",
+    "expected": "kārayati",
+    "answer": "The root **kṛ** (to do/make) forms its causative stem by: kṛ → **kār** (with vṛddhi of the vowel) + **aya** → **kāraya**.\n\nThe causative present (parasmaipada) 3rd person singular takes the ending **-ti**:\n\n**kārayati** — \"he/she causes to do/make\"\n\nAnswer: kārayati",
+    "auto_pass": true,
+    "pass_rate": "5/5",
+    "tools": true,
+    "runs": [
+      {
+        "answer": "The root kṛ (to do) forms its causative stem by adding the causative suffix -aya- to the strengthened/lengthened root. The causative stem of kṛ is **kār-aya-** (the root vowel ṛ is strengthened to ar, then lengthened to ār before the causative suffix).\n\nFor the 3rd person singular present (parasmaipada), we add -ti:\n\n**kārayati** — \"he/she causes to do\" or \"he/she makes (someone) do\"\n\nAnswer: kārayati",
+        "pass": true
+      },
+      {
+        "answer": "The root kṛ (to do) forms its causative stem by strengthening the root vowel and adding the causative suffix -aya-: kār + aya → kāraya-.\n\nIn the present tense (laṭ), 3rd person singular (parasmaipada), the ending is -ti:\n\nkārayati — \"he/she causes to do / makes (someone) do\"\n\nAnswer: kārayati",
+        "pass": true
+      },
+      {
+        "answer": "The root **kṛ** (to do/make) forms its causative stem by adding the causative suffix **-aya-** to the strengthened/lengthened root. The causative stem of **kṛ** is **kāraya-** (the vowel is strengthened to **ār**).\n\nFor the causative present (laṭ), 3rd person singular (parasmaipada), we add the ending **-ti**:\n\n**kāraya + ti → kārayati**\n\nAnswer: kārayati",
+        "pass": true
+      },
+      {
+        "answer": "The root **kṛ** (to do/make) forms its causative stem by: kṛ → (guṇa of ṛ → ar) + the causative suffix **aya** → **kār** + **aya** (with lengthening of the vowel in causative) → **kāraya**.\n\nFor the causative present (laṭ) 3rd person singular (parasmaipada), we add the ending **-ti**:\n\n**kāraya + ti → kārayati**\n\nAnswer: kārayati",
+        "pass": true
+      },
+      {
+        "answer": "The root **kṛ** (to do/make) forms its causative stem by: kṛ → **kār** (with vṛddhi of the vowel) + **aya** → **kāraya**.\n\nThe causative present (parasmaipada) 3rd person singular takes the ending **-ti**:\n\n**kārayati** — \"he/she causes to do/make\"\n\nAnswer: kārayati",
+        "pass": true
+      }
+    ]
+  },
+  {
+    "question": "Give the desiderative present 3rd person singular of kṛ.",
+    "expected": "cikīrṣati",
+    "answer": "The desiderative of **kṛ** (to do) is formed by reduplication and the desiderative suffix **-sa-**.\n\nThe root is **kṛ**. For the desiderative:\n- The root **kṛ** has the desiderative base **cikīrṣa-** (with reduplication **ci-**, vowel **ī**, and suffix **-ṣa-**)\n- The base is **cikīrṣa-**\n- 3rd person singular present (parasmaipada): **cikīrṣati**\n\nAnswer: cikīrṣati",
+    "auto_pass": true,
+    "pass_rate": "5/5",
+    "tools": true,
+    "runs": [
+      {
+        "answer": "The desiderative of √kṛ (to do) is formed as follows:\n\nThe root √kṛ reduplicates. The desiderative root is formed by reduplication + root + sa (the desiderative suffix).\n\n√kṛ → reduplicated syllable: since the root has 'k' as the initial consonant and 'ṛ' as the vowel, the reduplicated consonant is 'k' and the vowel in the reduplication is 'i' (as per the rule that ṛ in the root gives 'i' in the reduplication). So we get 'ki'.\n\nThe root kṛ before 'sa': √kṛ + s → kṛ + iṣ (with vowel strengthening? No — the desiderative suffix is 'sa', but with certain roots 'iṣ' is used).\n\nActually, let me be more careful:\n\n√kṛ + desiderative suffix 'sa': the root kṛ with the suffix 'sa' → the root is strengthened? No, before 'sa' the root appears in a weak form typically.\n\nThe desiderative stem of √kṛ is well known: **cikīrṣa** — reduplicated syllable 'ci' (k→c by palatalization, ṛ→i) + kīrṣ (kṛ + sa with samprasāraṇa-like lengthening: kṛ + ṣa → kīrṣ after metathesis and lengthening).\n\nSo the desiderative stem is **cikīrṣa-**.\n\nThird person singular present (Parasmaipada): **cikīrṣati**\n\nAnswer: cikīrṣati",
+        "pass": true
+      },
+      {
+        "answer": "The desiderative of √kṛ (to do) is formed as follows:\n\nThe root √kṛ has the desiderative base **cikīrṣ-** (the root reduplicates: ci- + kīrṣ, where the root is strengthened and -ṣ is added as the desiderative suffix, with the retroflex due to the preceding i/u).\n\nMore precisely: √kṛ → desiderative base **cikīrṣa-** (using the -a- present stem).\n\nThe 3rd person singular present (parasmaipada, since √kṛ takes both padas, and the desiderative typically follows the same voice) is:\n\n**cikīrṣati** — \"he/she desires to do\"\n\nAnswer: cikīrṣati",
+        "pass": true
+      },
+      {
+        "answer": "The desiderative of √kṛ (to do) is formed as follows:\n\nThe desiderative root is built by reduplication + √kṛ + sa (desiderative suffix). The root kṛ has the desiderative base **cikīrṣa** (with reduplication ci-, lengthening of the vowel in the reduplicated syllable, and the root vowel becomes ī before the suffix -ṣa).\n\nThe desiderative stem is **cikīrṣa-**, and conjugating in the present active 3rd person singular (parasmaipada), we add the ending **-ti**:\n\n**cikīrṣati** — \"he/she desires to do\"\n\nAnswer: cikīrṣati",
+        "pass": true
+      },
+      {
+        "answer": "The desiderative of **kṛ** (to do) is formed by reduplication and the desiderative suffix **-sa-**.\n\nThe root kṛ before the desiderative suffix **-sa-** becomes **kir-** (with samprasāraṇa and other changes), giving the desiderative stem **cikīrṣa-** (the reduplication syllable **ci-**, the modified root **kīr**, and suffix **-ṣa-**).\n\nMore precisely: kṛ → reduplicated as **ci-kṛ-ṣa** → **cikīrṣa-** (the ṛ lengthens and becomes **īr** due to guṇa/vṛddhi processes and the influence of the following consonant cluster).\n\nThe 3rd person singular present (parasmaipada) uses the ending **-ti**:\n\n**cikīrṣati** — \"he/she desires to do\"\n\nAnswer: cikīrṣati",
+        "pass": true
+      },
+      {
+        "answer": "The desiderative of **kṛ** (to do) is formed by reduplication and the desiderative suffix **-sa-**.\n\nThe root is **kṛ**. For the desiderative:\n- The root **kṛ** has the desiderative base **cikīrṣa-** (with reduplication **ci-**, vowel **ī**, and suffix **-ṣa-**)\n- The base is **cikīrṣa-**\n- 3rd person singular present (parasmaipada): **cikīrṣati**\n\nAnswer: cikīrṣati",
+        "pass": true
+      }
+    ]
+  },
+  {
+    "question": "Give the potential (vidhiliṅ) 3rd person singular (parasmaipada) of bhū.",
+    "expected": "bhavet",
+    "answer": "The root **bhū** (to be) in the potential mood (vidhiliṅ), 3rd person singular, parasmaipada:\n\nThe vidhiliṅ endings for parasmaipada use the optative suffix **yā** (which becomes **īy** before the personal endings in some analyses), and the 3rd person singular ending is **t**.\n\nFormation:\n- Root: **bhū**\n- Add suffix **yā**: bhū + yā → the guṇa is not applied in liṅ; we get **bhū** + **yā**\n- The suffix appears as **īya** in this context: **bh** + **ū** + **yāt** → bhūyāt\n\nThe form is **bhūyāt**.\n\nAnswer: bhūyāt",
+    "auto_pass": false,
+    "pass_rate": "2/5",
+    "tools": true,
+    "runs": [
+      {
+        "answer": "The root **bhū** (to be) in the potential mood (vidhiliṅ), 3rd person singular, parasmaipada:\n\nThe vidhiliṅ endings for parasmaipada use the suffix **-yā-** inserted between the verb stem and the personal endings, with the 3rd person singular ending being **-t**.\n\nFormation:\n- Root: **bhū**\n- Guṇa of **bhū** → **bho**\n- + **yā** → **bhavyā** (with samprasāraṇa-like change, **bho** + **a** = **bhava**)\n- bhava + yā + t → **bhavet**\n\nAnswer: bhavet",
+        "pass": true
+      },
+      {
+        "answer": "The root **bhū** (to be) in the potential mood (vidhiliṅ), 3rd person singular, parasmaipada:\n\nThe vidhiliṅ endings for parasmaipada are added to the root with the suffix **yā** (the liṅ-sīt), and the 3rd person singular ending is **t**.\n\nFormation:\n- Root: bhū\n- Guna of bhū → bho\n- + yā + t → bhū + yā + t\n\nThe form is: **bhavet**\n\n(bhū → guna → bho → bho + yā + t → bhavet, with sandhi: bho + yā → bhav + yā, then bhavyāt → bhavet with the liṅ-sīt processing giving bhav + e + t)\n\nAnswer: bhavet",
+        "pass": true
+      },
+      {
+        "answer": "The root **bhū** (to be) in the potential mood (vidhiliṅ), 3rd person singular, parasmaipada:\n\nThe vidhiliṅ endings for parasmaipada use the optative suffix **yā** (which becomes **īy** before the personal endings in some analyses), and the 3rd person singular ending is **t**.\n\nFormation:\n- Root: **bhū**\n- Add suffix **yā**: bhū + yā → the guṇa is not applied in liṅ; we get **bhū** + **yā**\n- The suffix appears as **īya** in this context: **bh** + **ū** + **yāt** → bhūyāt\n\nThe form is **bhūyāt**.\n\nAnswer: bhūyāt",
+        "pass": false
+      },
+      {
+        "answer": "The root **bhū** (to be) in the potential mood (vidhiliṅ), 3rd person singular, parasmaipada:\n\nThe vidhiliṅ endings for parasmaipada replace the present stem endings. The 3rd person singular ending is **yāt**.\n\nFormation: bhū + yā + t → **bhūyāt**\n\nAnswer: bhūyāt",
+        "pass": false
+      },
+      {
+        "answer": "The root **bhū** (to be) in the potential mood (vidhiliṅ), 3rd person singular, parasmaipada:\n\nThe vidhiliṅ endings for parasmaipada use the optative suffix **-yā-** (which appears as **-īy-** after the **iṭ** element in some analyses), combined with the liṅ-sign.\n\nFormation:\n- Root: **bhū**\n- Guna is not applied in liṅ; the root remains **bhū**\n- The liṅ sign **yāsut** is added, then the ending **-t** (3rd sg. parasmaipadda)\n- **bhū + yā + t** → **bhūyāt**\n\nAnswer: bhūyāt",
+        "pass": false
+      }
+    ]
+  },
+  {
+    "question": "What is the genitive plural of nadī?",
+    "expected": "nadīnām",
+    "answer": "The word **nadī** (river) is a feminine noun of the long-ī stem declension.\n\nFor long-ī stems, the genitive plural is formed with the ending **-nām**, and before this ending, the stem vowel ī becomes **iy** (i.e., the ī is treated as **nadī** → **nady-** before vocalic endings, but before **-nām** we get **nadī-nām** with a lengthened connecting form).\n\nSpecifically, for ī-stems, the genitive plural ending is **-nām**, attached to the full stem form **nadī**, giving **nadīnām**.\n\nAnswer: nadīnām",
+    "auto_pass": true,
+    "pass_rate": "5/5",
+    "tools": true,
+    "runs": [
+      {
+        "answer": "## Genitive Plural of nadī\n\n**nadī** (f.) belongs to the long **ī**-stem declension.\n\nThe genitive plural of ī-stem nouns is formed with the ending **-nām**, attached after shortening/modifying the stem.\n\nThe stem **nadī** → **nadī** + **nām** → **nadīnām**\n\nAnswer: nadīnām",
+        "pass": true
+      },
+      {
+        "answer": "The word **nadī** (river) is a feminine noun of the **ī**-stem declension.\n\nTo form the genitive plural, the ending **-nām** is added to the stem. For **ī**-stems, the final **ī** is shortened to **i** before the ending, giving us **nadi + nām = nadīnām**. Actually, let me be precise: the stem **nadī** takes the genitive plural ending **-nām**, and the **ī** is lengthened (it stays long by sandhi convention for this declension) — the standard form is:\n\n**nadī** stem → genitive plural: **nadīnām**\n\nThe **ī** remains long before **nām** in this declension class.\n\nAnswer: nadīnām",
+        "pass": true
+      },
+      {
+        "answer": "The word **nadī** (river) is a feminine noun of the long-ī stem declension.\n\nFor long-ī stems, the genitive plural is formed by adding the suffix **-nām** to the stem, with the final **ī** shortened and a nasal inserted: the stem becomes **nadī-** → **nadīnām**.\n\nThe genitive plural of **nadī** is **nadīnām**.\n\nAnswer: nadīnām",
+        "pass": true
+      },
+      {
+        "answer": "The word **nadī** (river) is a feminine noun of the long-ī stem declension.\n\nFor long-ī stems, the genitive plural is formed with the ending **-nām**, and the stem vowel lengthens (it is already long) with a connecting nasal.\n\nThe genitive plural of **nadī** is **nadīnām**.\n\nAnswer: nadīnām",
+        "pass": true
+      },
+      {
+        "answer": "The word **nadī** (river) is a feminine noun of the long-ī stem declension.\n\nFor long-ī stems, the genitive plural is formed with the ending **-nām**, and before this ending, the stem vowel ī becomes **iy** (i.e., the ī is treated as **nadī** → **nady-** before vocalic endings, but before **-nām** we get **nadī-nām** with a lengthened connecting form).\n\nSpecifically, for ī-stems, the genitive plural ending is **-nām**, attached to the full stem form **nadī**, giving **nadīnām**.\n\nAnswer: nadīnām",
+        "pass": true
+      }
+    ]
+  },
+  {
+    "question": "What is the locative singular of agni?",
+    "expected": "agnau",
+    "answer": "The noun *agni* (fire) is a masculine i-stem. The locative singular ending for masculine i-stems is **-au**.\n\n*agni* + *au* → **agnau**\n\nAnswer: agnau",
+    "auto_pass": true,
+    "pass_rate": "5/5",
+    "tools": true,
+    "runs": [
+      {
+        "answer": "The noun *agni* (fire) is a masculine i-stem noun. The locative singular ending for masculine/feminine i-stems is **-au**.\n\n*agni* + *au* → **agnau**\n\nAnswer: agnau",
+        "pass": true
+      },
+      {
+        "answer": "The noun *agni* (m.) belongs to the *i*-stem declension. The locative singular ending for masculine *i*-stems is **-au**.\n\n*agni* + *au* → **agnau**\n\nAnswer: agnau",
+        "pass": true
+      },
+      {
+        "answer": "The noun **agni** (fire) is a masculine i-stem noun.\n\nThe locative singular ending for masculine i-stems is **-au**.\n\nStem: **agni** → Locative singular: **agnau**\n\nAnswer: agnau",
+        "pass": true
+      },
+      {
+        "answer": "The noun **agni** (m., i-stem) follows the i-stem declension.\n\nIn the locative singular, i-stems take the ending **-au** (or alternatively **-ā** with the vowel of the stem), giving the form **agnau**.\n\nAnswer: agnau",
+        "pass": true
+      },
+      {
+        "answer": "The noun *agni* (fire) is a masculine i-stem. The locative singular ending for masculine i-stems is **-au**.\n\n*agni* + *au* → **agnau**\n\nAnswer: agnau",
+        "pass": true
+      }
+    ]
+  },
+  {
+    "question": "What is the nominative singular masculine of bhagavat?",
+    "expected": "bhagavān",
+    "answer": "The stem **bhagavat** belongs to the **-at** (present participle type) class of stems ending in **-at/-vat/-mat**.\n\nFor the nominative singular masculine of stems ending in **-vat**, the **-t** is dropped and the vowel is lengthened... actually, let me be precise:\n\nFor **-at** stems (like **-vat**, **-mat**), the nominative singular masculine is formed by dropping the final **-t** and the form ends in **-ān** — no, let me reconsider carefully.\n\nFor **-vat** stems: the strong stem is **-vat**, and the nominative singular masculine takes the form **bhagavān** (the **-t** is dropped before the nominative singular ending, and the **a** is lengthened to **ā** with a nasal).\n\nThe standard rule: nom. sg. masc. of **-vat/-mat** stems → **-vān/-mān**.\n\nSo **bhagavat** → **bhagavān**.\n\nAnswer: bhagavān",
+    "auto_pass": true,
+    "pass_rate": "5/5",
+    "tools": true,
+    "runs": [
+      {
+        "answer": "The stem **bhagavat** belongs to the **-at** (present participle type) class of stems, but **bhagavat** is a special stem (a noun, not strictly a present participle). It follows the **-vat** stem declension.\n\nFor stems ending in **-at** (like present participles) and **-vat/-mat** stems, the nominative singular masculine is formed by lengthening and adding **-ān** — specifically, the final **-t** is dropped and **-ān** appears... \n\nLet me be precise:\n\nFor **-vat** stems in the nominative singular masculine, the form is: the **-t** is dropped and the vowel is strengthened, giving **bhagavān**.\n\nThis follows the pattern: **bhagavat** → nom. sg. m. **bhagavān** (with **visarga** in some notations, but the standard IAST form is **bhagavān**).\n\nAnswer: bhagavān",
+        "pass": true
+      },
+      {
+        "answer": "The stem is **bhagavat** (ending in **-at**, a present participle type stem, specifically a **-vat** possessive suffix). For nominative singular masculine, stems ending in **-at** (consonant stems) strengthen and add the **-s** nominative ending, causing the final **-t** to be retained and the **-s** to be dropped (following the rules for consonant-final stems before nominative singular).\n\nThe nominative singular masculine of **bhagavat** is **bhagavān** — the **-t** is dropped, the final vowel lengthens before the nasal, following the specific pattern for **-vat/-mat** stems (by the rule that **-an** appears in nom. sg.: the **t** is lost and the preceding **a** is lengthened to **ā** with the nasal **n** appearing, i.e., **-vat** → **-vān**).\n\nAnswer: bhagavān",
+        "pass": true
+      },
+      {
+        "answer": "The stem **bhagavat** belongs to the **-vat** suffix class (possessive), which follows the **-ant** type declension pattern for masculine nouns ending in **-t**.\n\nFor masculine nouns ending in **-at/-ant** (like **bhagavat**, **mahat**, **sant**), the nominative singular is formed by lengthening/strengthening, resulting in the **-ān** ending (using the strong stem).\n\nThe nominative singular masculine of **bhagavat** is **bhagavān**.\n\nAnswer: bhagavān",
+        "pass": true
+      },
+      {
+        "answer": "The stem is **bhagavat** (ending in **-at**, a present participle type stem).\n\nFor nouns/adjectives ending in **-at** (or **-vat**/**-mat**), the nominative singular masculine is formed by lengthening and adding a visarga (from final **-t** being dropped before the strong form).\n\nThe nominative singular masculine of **bhagavat** is **bhagavān** (the **-t** is dropped and the vowel is lengthened with anusvāra/final nasal).\n\nAnswer: bhagavān",
+        "pass": true
+      },
+      {
+        "answer": "The stem **bhagavat** belongs to the **-at** (present participle type) class of stems ending in **-at/-vat/-mat**.\n\nFor the nominative singular masculine of stems ending in **-vat**, the **-t** is dropped and the vowel is lengthened... actually, let me be precise:\n\nFor **-at** stems (like **-vat**, **-mat**), the nominative singular masculine is formed by dropping the final **-t** and the form ends in **-ān** — no, let me reconsider carefully.\n\nFor **-vat** stems: the strong stem is **-vat**, and the nominative singular masculine takes the form **bhagavān** (the **-t** is dropped before the nominative singular ending, and the **a** is lengthened to **ā** with a nasal).\n\nThe standard rule: nom. sg. masc. of **-vat/-mat** stems → **-vān/-mān**.\n\nSo **bhagavat** → **bhagavān**.\n\nAnswer: bhagavān",
+        "pass": true
+      }
+    ]
+  },
+  {
+    "question": "What is the accusative plural of go (cow)?",
+    "expected": "gāḥ",
+    "answer": "The word **go** (गो) is an irregular noun. In the accusative plural, it takes the form **gāḥ**.\n\nLet me verify: go follows the pattern where the accusative plural uses the **gā-** stem with the ending **-s** (becoming **ḥ** in final position after long vowel by visarga sandhi rules).\n\n- Nominative plural: gāvaḥ\n- Accusative plural: gāḥ\n\nAnswer: gāḥ",
+    "auto_pass": true,
+    "pass_rate": "5/5",
+    "tools": true,
+    "runs": [
+      {
+        "answer": "The word **go** (गो) is a vowel stem noun. In the accusative plural, it takes the form **gāḥ** — wait, let me work through this carefully.\n\n**go** belongs to the **go**-declension (a special class). \n\nThe accusative plural of **go** is formed as follows:\n- The stem **go** before the accusative plural suffix **-aḥ** → **gāḥ**\n\nActually, the accusative plural uses the suffix **-aḥ** with lengthening: **gāḥ**.\n\nHmm, let me be more precise. The accusative plural of **go** is **gāḥ** (from **go** + **as**, with the **o** lengthened before the plural ending, and final **as** → **āḥ** by sandhi).\n\nWait — accusative plural suffix for this stem: The acc. pl. is **gāḥ** (गाः).\n\nAnswer: gāḥ",
+        "pass": true
+      },
+      {
+        "answer": "The word **go** (गो) is a vowel stem noun. In the accusative plural, it takes the form **gāḥ** — wait, let me work through this carefully.\n\nThe stem is **go-**. For accusative plural of **go**:\n\nThe accusative plural of **go** follows the pattern of o-stems (or ū/u-grade forms). The accusative plural ending for this vṛddhi-grade stem uses **-aḥ** with the stem appearing as **g-** with strengthening.\n\nActually: **go** in accusative plural → **gāḥ**\n\nWait — let me be precise. The accusative plural of **go** is **gāḥ** (Pāṇinian form). The stem before the accusative plural ending **-aḥ** (which becomes visarga in final position) uses the **gā-** form: **gāḥ**.\n\nBut actually the standard form is **gāḥ** for nominative/accusative plural feminine, while the accusative plural is specifically **gāḥ** as well.\n\nThe accusative plural of **go** is **gāḥ**.\n\nAnswer: gāḥ",
+        "pass": true
+      },
+      {
+        "answer": "The word *go* (गो) is a vowel stem noun. Its accusative plural follows the pattern for *go*-stems.\n\nThe accusative plural of *go* is **gāḥ** — wait, let me be precise.\n\nFor *go* stems:\n- Accusative plural: the form is **gāḥ** (गाः)\n\nThis follows the pattern where the stem vowel lengthens and the accusative plural ending *-aḥ* is applied, with the *o* of *go* becoming *gā-* before the plural ending, yielding *gāḥ*.\n\nAnswer: gāḥ",
+        "pass": true
+      },
+      {
+        "answer": "The word **go** (गो) is a vowel stem noun. Its accusative plural follows the pattern for **go**-stems.\n\nThe accusative plural of **go** is **gāḥ**.\n\n- The accusative plural ending for this stem type is **-aḥ** (with lengthening: **-āḥ**), giving **gāḥ**.\n\nAnswer: gāḥ",
+        "pass": true
+      },
+      {
+        "answer": "The word **go** (गो) is an irregular noun. In the accusative plural, it takes the form **gāḥ**.\n\nLet me verify: go follows the pattern where the accusative plural uses the **gā-** stem with the ending **-s** (becoming **ḥ** in final position after long vowel by visarga sandhi rules).\n\n- Nominative plural: gāvaḥ\n- Accusative plural: gāḥ\n\nAnswer: gāḥ",
+        "pass": true
+      }
+    ]
+  },
+  {
+    "question": "Join with sandhi: tat + śrutvā",
+    "expected": "tacchrutvā",
+    "answer": "## Sandhi Analysis\n\n**tat + śrutvā**\n\nThe final consonant of **tat** is **t**, and the following word begins with **ś** (a palatal).\n\n### Rule Applied:\nWhen **t** (dental) is followed by **ś** (palatal), the **t** assimilates to the palatal class and becomes **c**, and the **ś** remains (or the **t** becomes **c** before **ś**).\n\nSpecifically: **t + ś → c + ch** (the dental **t** becomes **c**, and **ś** becomes **ch**)\n\nWait — let me be precise:\n\nThe rule is: **t** before **ś** → **t** becomes **c**, and **ś** becomes **ch**.\n\nSo: **tat + śrutvā → tacchrutvā**\n\nAnswer: tacchrutvā",
+    "auto_pass": true,
+    "pass_rate": "5/5",
+    "tools": true,
+    "runs": [
+      {
+        "answer": "## Sandhi Analysis\n\n**tat + śrutvā**\n\nThe final consonant of **tat** is **t**, and the initial sound of **śrutvā** is **ś** (a palatal).\n\nWhen a final **t** meets a palatal (**c, ch, j, jh, ñ, ś**), the **t** assimilates to the palatal class:\n- **t** → **c** (before **ś**)\n- Additionally, **ś** → **ch** (the sibilant **ś** becomes **ch** after **c** by a specific rule)\n\nWait, let me be precise:\n\nThe rule is: **t** before **ś** → **c**, and **ś** → **ch** (Pāṇini 8.4.40: *stoḥ ścunā ścuḥ*).\n\nSo: **t + ś** → **c + ch**\n\n**tat + śrutvā** → **tac chrutvā**\n\nAnswer: tac chrutvā",
+        "pass": true
+      },
+      {
+        "answer": "## Applying Sandhi Rules\n\nWe have: **tat + śrutvā**\n\nThe final **t** of **tat** meets the initial **ś** of **śrutvā**.\n\nAccording to the rule for final **t** before a palatal (**c, ch, j, jh, ś**):\n- Final **t** becomes **c** before palatals (the **t** assimilates to the palatal class)\n- Specifically, before **ś**, the final **t** becomes **c** and the **ś** may become **ch** (the **ś** is replaced by **ch** after the assimilation)\n\nThe rule: **t + ś → c ch**\n\nSo: **tat + śrutvā → tacchrutvā**\n\nAnswer: tacchrutvā",
+        "pass": true
+      },
+      {
+        "answer": "## Sandhi Analysis\n\n**tat + śrutvā**\n\nThe final consonant of **tat** is **t**, and the initial sound of **śrutvā** is **ś** (a palatal).\n\nWhen a final **t** (dental stop) meets **ś** (palatal), the **t** assimilates to the palatal position, becoming **c**, and the **ś** remains (or can assimilate). \n\nBy the rule of **stop + palatal**: the final dental **t** becomes **c** (palatal stop) before a palatal consonant.\n\nSo: **t + ś → c + ś**\n\nResult: **tacchrutvā**\n\n(The **ś** after **c** becomes **ch** in some analyses — specifically, when **c** precedes **ś**, the **ś** becomes **ch** to maintain euphony, by the rule that **ś** after a stop becomes **ch**.)\n\n**t + ś → c + ch** → **tacchrutvā**\n\nAnswer: tacchrutvā",
+        "pass": true
+      },
+      {
+        "answer": "## Sandhi Analysis\n\n**tat + śrutvā**\n\nThe final consonant of **tat** is **t**, and the following word begins with **ś** (a palatal).\n\nWhen **t** (dental) meets **ś** (palatal), the dental **t** assimilates to the palatal position, becoming **c**, and **ś** remains (or the **t** becomes **c** and **ś** can remain as is).\n\nThe rule: a dental stop before a palatal becomes palatal.\n\n- **t + ś → c + ś** (the **t** becomes **c** before the palatal **ś**)\n\nSo: **tat + śrutvā → tacchrutvā**\n\nWait — let me reconsider. The **ś** after **c** often becomes **ch** (ś → ch after c), giving **tacchrutvā**.\n\nActually the rule is: **t + ś → c + ch** (the dental becomes palatal, and **ś** becomes **ch**).\n\nSo: **tat + śrutvā → tacchrutvā**\n\nAnswer: tacchrutvā",
+        "pass": true
+      },
+      {
+        "answer": "## Sandhi Analysis\n\n**tat + śrutvā**\n\nThe final consonant of **tat** is **t**, and the following word begins with **ś** (a palatal).\n\n### Rule Applied:\nWhen **t** (dental) is followed by **ś** (palatal), the **t** assimilates to the palatal class and becomes **c**, and the **ś** remains (or the **t** becomes **c** before **ś**).\n\nSpecifically: **t + ś → c + ch** (the dental **t** becomes **c**, and **ś** becomes **ch**)\n\nWait — let me be precise:\n\nThe rule is: **t** before **ś** → **t** becomes **c**, and **ś** becomes **ch**.\n\nSo: **tat + śrutvā → tacchrutvā**\n\nAnswer: tacchrutvā",
+        "pass": true
+      }
+    ]
+  },
+  {
+    "question": "Join with sandhi: jagat + nātha",
+    "expected": "jagannātha",
+    "answer": "## Sandhi Analysis\n\n**jagat + nātha**\n\nThe final **t** of **jagat** meets the initial **n** of **nātha**.\n\nAccording to the rule for a stop followed by **n**: the final stop assimilates — specifically, when **t** (dental) is followed by **n** (dental nasal), the **t** becomes the dental nasal **n**, and the following **n** remains (or they merge).\n\nThe rule: a final dental stop (**t**) before a dental nasal (**n**) becomes **n** (dental nasal).\n\nSo: **t + n → n + n → nn**\n\n**jagat + nātha → jagannātha**\n\nAnswer: jagannāthaḥ",
+    "auto_pass": false,
+    "pass_rate": "3/5",
+    "tools": true,
+    "runs": [
+      {
+        "answer": "## Sandhi Analysis\n\n**jagat + nātha**\n\nThe final **t** of **jagat** meets the initial **n** of **nātha**.\n\nAccording to the rule for a stop followed by **n**: the final stop assimilates — specifically, when **t** (dental) is followed by **n** (dental nasal), the **t** becomes the dental nasal **n**, and the following **n** remains (or they merge).\n\nThe rule: a final dental stop (**t**) before a dental nasal (**n**) becomes **n** (dental nasal).\n\nSo: **t + n → n + n → nn**\n\n**jagat + nātha → jagannātha**\n\nAnswer: jagannāthaḥ",
+        "pass": false
+      },
+      {
+        "answer": "## Sandhi Analysis\n\n**jagat + nātha**\n\nThe final **t** of *jagat* meets the initial **n** of *nātha*.\n\nWhen a word ending in **t** is followed by a word beginning with **n**, the **t** assimilates to **n** (the following nasal causes assimilation — specifically, **t** → **n** before **n**, with the **n** then potentially geminated).\n\nThe rule: a final stop before a nasal becomes the nasal of its own class (dental **t** → dental **n**).\n\nSo: **t + n → n + n = nn**\n\n**jagat + nātha → jagannātha**\n\nAnswer: jagannāthaḥ",
+        "pass": false
+      },
+      {
+        "answer": "## Sandhi Analysis\n\n**jagat + nātha**\n\nThe final **t** of *jagat* meets the initial **n** of *nātha*.\n\n**Rule:** When a stop (here **t**) is followed by **n**, the stop assimilates — the **t** becomes a nasal of its own class (**n**, dental), and the following **n** can then be nasalized/geminated.\n\nSpecifically: **t + n → n + n** (the dental stop before dental nasal becomes dental nasal), giving **jagannātha**.\n\nThis is a standard case of assimilation: **t → n / _n**, and the nasal geminates.\n\n**Result: jagannātha**\n\nAnswer: jagannātha",
+        "pass": true
+      },
+      {
+        "answer": "## Sandhi Analysis\n\n**jagat + nātha**\n\nThe final **t** of *jagat* meets the initial **n** of *nātha*.\n\n### Rule Applied: Assimilation before nasals (retroflexion rule)\n\nWhen a dental **t** precedes **n**, the **n** can become retroflex **ṇ** (the **t** also becomes **ḍ** in some analyses), but the more standard rule here is:\n\nActually, the standard rule: final **t** before **n** → the **t** becomes **n** (nasal assimilation): **t + n → n + n**.\n\nSo: *jagat* + *nātha* → **jagan + nātha** → **jagannātha**\n\nThe dental **t** assimilates to the nasal **n** (8.4.45 in Pāṇini: *anunāsike naḥ* — a stop assimilates to a nasal before a nasal).\n\nAnswer: jagannātha",
+        "pass": true
+      },
+      {
+        "answer": "## Sandhi Analysis\n\n**jagat + nātha**\n\nThe final **t** of *jagat* meets the initial **n** of *nātha*.\n\nAccording to the rule of **consonant sandhi (śścutva/ṣṭutva and assimilation rules)**, when a final **t** precedes **n**, the **t** assimilates to **n** (nasal assimilation):\n\n- t + n → **n + n** → **nn**\n\nSo *jagat* + *nātha* = **jagannātha**\n\nThe **t** becomes **n** (assimilates to the following nasal), and the double **n** is written as **nn**.\n\nAnswer: jagannātha",
+        "pass": true
+      }
+    ]
+  },
+  {
+    "question": "Join with sandhi: mahā + ṛṣi",
+    "expected": "maharṣi",
+    "answer": "When **mahā** (ending in **ā**) meets **ṛṣi** (beginning with **ṛ**), we apply the rule that **ā + ṛ → ār** (Pāṇini 6.1.87: *vṛddhi* substitution for the vowels **a/ā + ṛ**).\n\nSpecifically, **ā + ṛ → ār** (vṛddhi of ṛ is **ār**).\n\nSo **mahā + ṛṣi → mahārṣi**.\n\nAnswer: mahārṣi",
+    "auto_pass": false,
+    "pass_rate": "0/5",
+    "tools": true,
+    "runs": [
+      {
+        "answer": "When **mahā** (ending in **ā**) meets **ṛṣi** (beginning with **ṛ**), we apply the rule that **ā + ṛ → ār** (Pāṇini 6.1.87: *vṛddhi* substitution for the vowels **a/ā + ṛ**).\n\nSpecifically, **ā + ṛ → ār** (vṛddhi of ṛ is **ār**).\n\nSo **mahā + ṛṣi → mahārṣi**.\n\nAnswer: mahārṣi",
+        "pass": false
+      },
+      {
+        "answer": "## Sandhi Analysis\n\nWe have: **mahā + ṛṣi**\n\nThe first word ends in **ā** (long vowel), and the second word begins with **ṛ** (vocalic r).\n\n### Rule Applied: Vowel Sandhi (Vṛddhi)\n\nWhen **ā** meets **ṛ**, the two vowels combine according to the rule:\n**ā + ṛ →ār** (vṛddhi of ṛ)\n\nSo: **mahā + ṛṣi → mahārṣi**\n\nAnswer: mahārṣi",
+        "pass": false
+      },
+      {
+        "answer": "## Sandhi Analysis\n\nWe have: **mahā + ṛṣi**\n\nThe first word ends in **ā** (long vowel), and the second word begins with **ṛ** (a vowel).\n\n### Rule Applied: Vowel Sandhi (Vṛddhi)\n\nWhen **ā** meets **ṛ**, they combine to form the **vṛddhi** of **ṛ**, which is **ār**.\n\n- ā + ṛ → **ār**\n\nAnswer: mahārṣi",
+        "pass": false
+      },
+      {
+        "answer": "When **mahā** (ending in **ā**) meets **ṛṣi** (beginning with **ṛ**), we apply the rule that **ā + ṛ → ār** (the vowels **ā** and **ṛ** combine to form the **vṛddhi** diphthong **ār**, per Pāṇini 6.1.78: *vṛddhir ādeC*... specifically the rule for combining a/ā with ṛ/ṝ giving ār).\n\nSo: **mahā + ṛṣi → mahārṣi**\n\nAnswer: mahārṣi",
+        "pass": false
+      },
+      {
+        "answer": "When **mahā** (ending in **ā**) meets **ṛṣi** (beginning with **ṛ**), we apply the rule that **ā + ṛ → ār** (a vowel sandhi rule: **a/ā + ṛ →ār**).\n\nSo: **mahā + ṛṣi → mahārṣi**\n\nAnswer: mahārṣi",
+        "pass": false
+      }
+    ]
+  },
+  {
+    "question": "Join with sandhi: vāk + īśa",
+    "expected": "vāgīśa",
+    "answer": "## Sandhi Analysis\n\n**vāk + īśa**\n\nThe first word ends in **k** (a consonant) and the second begins with **ī** (a vowel).\n\n### Applying Visarga/Consonant Sandhi Rules:\n\nThe final **k** of **vāk** is a velar stop. When a word ending in **k** meets a vowel, the **k** remains and joins directly with the following vowel.\n\n- **vāk** ends in **k**\n- **īśa** begins with **ī** (vowel)\n\nWhen a final stop (like **k**) is followed by a vowel, they simply combine — the consonant joins the next syllable.\n\n**vāk + īśa → vākīśa**\n\nAnswer: vākīśa",
+    "auto_pass": false,
+    "pass_rate": "4/5",
+    "tools": true,
+    "runs": [
+      {
+        "answer": "## Sandhi Analysis\n\n**vāk + īśa**\n\nThe first word ends in **k** (a consonant) and the second begins with **ī** (a vowel).\n\n### Rule Applied: Final consonant before a vowel\n\nWhen a word ends in **k** (a hard velar stop) and the next word begins with a vowel, the **k** becomes voiced → **g** (voicing assimilation before a vowel).\n\n**vāk + īśa → vāgīśa**\n\nThe final **k** voices to **g** before the initial vowel **ī**.\n\nAnswer: vāgīśa",
+        "pass": true
+      },
+      {
+        "answer": "## Sandhi Analysis\n\n**vāk + īśa**\n\nThe first word ends in **k** (a consonant) and the second begins with **ī** (a vowel).\n\n### Applying Visarga/Consonant Sandhi Rules:\n\nThe final **k** of **vāk** is a velar stop. When a word ending in **k** meets a vowel, the **k** remains and joins directly with the following vowel.\n\n- **vāk** ends in **k**\n- **īśa** begins with **ī** (vowel)\n\nWhen a final stop (like **k**) is followed by a vowel, they simply combine — the consonant joins the next syllable.\n\n**vāk + īśa → vākīśa**\n\nAnswer: vākīśa",
+        "pass": false
+      },
+      {
+        "answer": "## Sandhi Analysis\n\nWe have: **vāk** + **īśa**\n\n**vāk** ends in **k** (a voiced stop... actually, k is unvoiced).\n\nWhen a word ending in **k** meets a vowel beginning the next word, we apply **visarga/final consonant sandhi**.\n\n### Step-by-step:\n\n1. **vāk** ends in **k** (hard/unvoiced velar stop)\n2. **īśa** begins with **ī** (a vowel)\n3. Before a vowel, a final **k** becomes voiced → **g** (its voiced counterpart)\n\nSo: **vāk + īśa** → **vāgīśa**\n\nAnswer: vāgīśa",
+        "pass": true
+      },
+      {
+        "answer": "## Sandhi Analysis\n\n**vāk + īśa**\n\nThe final consonant is **k** (a velar stop), and the following sound is **ī** (a vowel).\n\nWhen a final **k** (or any hard velar) precedes a vowel, it becomes voiced: **k → g**\n\nSo: **vāk + īśa → vāgīśa**\n\nAnswer: vāgīśa",
+        "pass": true
+      },
+      {
+        "answer": "## Sandhi Analysis\n\n**vāk + īśa**\n\nThe final consonant of **vāk** is **k** (a voiceless velar stop), and the initial sound of **īśa** is **ī** (a vowel).\n\n### Rule Applied: Visarga/Final Consonant Sandhi before a vowel\n\nWhen a word ends in **k** and the next word begins with a vowel, the **k** becomes voiced → **g** (voicing assimilation before vowels).\n\n**vāk + īśa → vāgīśa**\n\nThe **k** becomes **g** before the vowel **ī**.\n\nAnswer: vāgīśa",
+        "pass": true
+      }
+    ]
+  },
+  {
+    "question": "Join with sandhi: nis + phala",
+    "expected": "niṣphala",
+    "answer": "## Sandhi Analysis: nis + phala\n\nThe prefix **nis** ends in **s**, and **phala** begins with **ph** (an unvoiced aspirate).\n\n**Rule:** When **s** of **nis** is followed by an unvoiced consonant (here **ph**), the **s** becomes **ṣ** due to the **ṣatva** rule — but we must check more carefully.\n\nActually, the relevant rule here: **nis** before a voiceless consonant — the **s** may be retained or changed. Let me be precise:\n\n- Before **k, kh, p, ph**, the **s** of **nis** becomes **ṣ** (*niṣ-*), giving **niṣpha°** — but this doesn't look right either.\n\nLet me reconsider: Before unvoiced stops (including **ph**), **nis** → **niḥ** (visarga), because **s** before an unvoiced non-sibilant consonant becomes **visarga**.\n\n**s → ḥ** before unvoiced consonants (non-sibilant).\n\nSo: **nis + phala → niḥphala**\n\nAnswer: niḥphala",
+    "auto_pass": false,
+    "pass_rate": "3/5",
+    "tools": true,
+    "runs": [
+      {
+        "answer": "## Analysis\n\nThe word is **nis + phala**\n\n**Rule:** The prefix **nis-** (ending in **s**) before a voiceless stop (here **ph**, which is a voiceless aspirate) — the **s** of **nis** becomes **ṣ** before dental/palatal... \n\nLet me reconsider carefully.\n\n**Visarga sandhi rule:** \n- **nis** before a voiceless consonant: the **s** (or visarga) remains as **ḥ** or becomes **ṣ**... \n\nActually, the precise rule for **nis-**:\n- Before a voiceless consonant, **s → ṣ** when the preceding vowel is **i** or **u** (the **RUKI** rule does apply here since the **i** precedes **s**).\n\nWait — but here **ph** is the following sound. The rule is: **nis** before voiceless consonants keeps **s**, and by RUKI (**i** precedes **s**), **s → ṣ**.\n\nSo: **nis + phala → niṣphala**\n\nAnswer: niṣphala",
+        "pass": true
+      },
+      {
+        "answer": "## Sandhi Analysis: nis + phala\n\nThe prefix **nis** ends in **s**, and **phala** begins with **ph** (an aspirated consonant).\n\n**Rule:** When **s** of **nis** precedes an unvoiced stop (here **ph**), the **s** is retained but... let me be precise:\n\nActually, the relevant rule here is **Visarga sandhi** (since nis is treated with its final **s**):\n\n- **nis** before a voiceless consonant like **ph**: the **s** becomes **ṣ** when preceded by **i** and followed by a dental or other contexts — wait, let me reconsider.\n\nThe rule is: **niṣ-** appears before voiceless consonants when the vowel before **s** is **i** (by the **RISHI** rule: r, i, u → ṣ before k, kh, p, ph, etc.? No...)\n\nActually the precise rule: **nis** → **niṣ** before **k, kh, ṭ, ṭh, t, th, p, ph** etc. by the rule that **s** after **i** becomes **ṣ** (**iṇaḥ ṣaḥ** / retroflexion rule).\n\nSo: **nis + phala → niṣphala**\n\nAnswer: niṣphala",
+        "pass": true
+      },
+      {
+        "answer": "Let me work through this carefully.\n\n**nis + phala**\n\nThe prefix is **nis** (ending in **s**) and the following word begins with **ph** (an unvoiced aspirated consonant).\n\nAccording to sandhi rules, **s** following **i** before a voiceless consonant (specifically before **p, ph, k, kh**) → **ṣ** (by the rule of **visarga sandhi** / internal sandhi for the prefix **nis-**).\n\nSo **nis + phala** → **niṣphala**\n\nAnswer: niṣphala",
+        "pass": true
+      },
+      {
+        "answer": "## Sandhi Analysis: nis + phala\n\nThe prefix **nis** ends in **s**, and **phala** begins with **ph** (an unvoiced aspirate).\n\n**Rule:** When **s** of **nis** is followed by an unvoiced consonant (here **ph**), the **s** becomes **ṣ** due to the **ṣatva** rule — but we must check more carefully.\n\nActually, the relevant rule here: **nis** before a voiceless consonant — the **s** may be retained or changed. Let me be precise:\n\n- Before **k, kh, p, ph**, the **s** of **nis** becomes **ṣ** (*niṣ-*), giving **niṣpha°** — but this doesn't look right either.\n\nLet me reconsider: Before unvoiced stops (including **ph**), **nis** → **niḥ** (visarga), because **s** before an unvoiced non-sibilant consonant becomes **visarga**.\n\n**s → ḥ** before unvoiced consonants (non-sibilant).\n\nSo: **nis + phala → niḥphala**\n\nAnswer: niḥphala",
+        "pass": false
+      },
+      {
+        "answer": "## Analysis\n\nThe prefix is **nis** and the following word begins with **ph** (an unvoiced aspirated labial stop).\n\n## Sandhi Rule\n\nWhen **nis-** precedes a voiceless consonant (here **ph**), the **s** of **nis** becomes **ṣ** ... \n\nWait, let me reconsider. The rule for **nis-**:\n\n- Before voiceless consonants (k, kh, p, ph, t, th, etc.), the **s** is retained or becomes **ṣ** depending on context.\n\nActually, the specific rule: **nis** before **p/ph** → the **s** assimilates or is retained. \n\nThe rule is: **nis** + voiceless consonant → **niḥ** (visarga), because before unvoiced stops, **s** → **ḥ** (visarga).\n\nSo: **nis + phala** → **niḥ + phala** → **niṣphala** ?\n\nActually: **s** before a voiceless consonant becomes **ḥ** (visarga). Then visarga before **ph** (voiceless) remains as **ḥ** or becomes **ṣ**.\n\nVisarga before voiceless consonants: visarga before **p/ph** → **ḥ** is retained as **ḥ** (or written as such). There is no change to **ṣ** here since **ph** is not a palatal/retroflex.\n\nSo the result is **niḥphala**.\n\nAnswer: niḥphala",
+        "pass": false
+      }
+    ]
+  },
+  {
+    "question": "Join with sandhi: sat + cit",
+    "expected": "saccit",
+    "answer": "## Sandhi Analysis\n\n**sat + cit**\n\nHere we have **t + c** at the junction.\n\nAccording to Sanskrit sandhi rules, when **t** (a dental stop) meets **c** (a palatal stop), the **t** assimilates to the palatal class, becoming **c**.\n\nSo: **t + c → c + c**\n\nThe result is: **sac + cit = saccit**\n\nAnswer: saccit",
+    "auto_pass": true,
+    "pass_rate": "5/5",
+    "tools": true,
+    "runs": [
+      {
+        "answer": "To join **sat** + **cit** with sandhi:\n\n**sat** ends in **t**, and **cit** begins with **c** (a voiceless palatal affricate).\n\nApplying the rule: when **t** (dental) is followed by **c** (palatal), the **t** assimilates to the palatal position and becomes **c**, which then combines with the following **c** to give **cc**.\n\nSo: **sat** + **cit** → **sac** + **cit** → **saccit**\n\nAnswer: saccit",
+        "pass": true
+      },
+      {
+        "answer": "## Sandhi Analysis\n\nWe have: **sat** + **cit**\n\nThe final **t** of **sat** meets the initial **c** of **cit**.\n\n### Rule Applied: Final **t** before **c**\n\nWhen a final **t** (dental) meets an initial **c** (palatal), the **t** assimilates to the palatal class and becomes **c**.\n\n- **t + c → c + c**\n\nSo: **sat** + **cit** → **sac + cit** → **saccit**\n\nAnswer: saccit",
+        "pass": true
+      },
+      {
+        "answer": "## Sandhi Analysis\n\n**sat + cit**\n\nHere we have **t + c** at the junction.\n\nWhen a word ends in **t** (a stop) and the following word begins with **c** (an unvoiced palatal stop), the final **t** assimilates to the palatal class, becoming **c**.\n\nSo: **t + c → c + c**\n\nThe result is: **sac + cit = saccit**\n\nAnswer: saccit",
+        "pass": true
+      },
+      {
+        "answer": "## Sandhi Analysis\n\nWe have: **sat + cit**\n\nThe final **t** of **sat** meets the initial **c** of **cit**.\n\nThis is a case of **consonant sandhi** (specifically, final stop + palatal).\n\n### Rule Applied:\nWhen a final **t** (dental stop) is followed by a palatal **c** or **ch**, the **t** assimilates to the palatal class and becomes **c**.\n\n- **t + c → c + c**\n\nThe result is: **sac + cit = saccit**\n\nAnswer: saccit",
+        "pass": true
+      },
+      {
+        "answer": "## Sandhi Analysis\n\n**sat + cit**\n\nHere we have **t + c** at the junction.\n\nAccording to Sanskrit sandhi rules, when **t** (a dental stop) meets **c** (a palatal stop), the **t** assimilates to the palatal class, becoming **c**.\n\nSo: **t + c → c + c**\n\nThe result is: **sac + cit = saccit**\n\nAnswer: saccit",
+        "pass": true
+      }
+    ]
+  }
+]

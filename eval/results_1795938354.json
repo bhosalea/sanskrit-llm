@@ -1,0 +1,86 @@
+[
+  {
+    "question": "Split the sandhi in: pāṇḍavāścaiva",
+    "expected": "pāṇḍavāḥ ca eva",
+    "answer": "Here is the full analysis:\n\n---\n\n## Sandhi Split: *pāṇḍavāścaiva*\n\n### Result of Split:\n> **pāṇḍavāḥ + ca + eva**\n\n---\n\n## Step-by-Step Analysis\n\nThe compound form can be broken into **two sandhi junctions**:\n\n### Junction 1: *pāṇḍavāḥ + ca* → *pāṇḍavāśca*\n\nThe word *pāṇḍavāḥ* ends in a **visarga (ḥ)**. When a visarga follows **a/ā** and is followed by a voiceless consonant like *ca*, it becomes **ś** (the sibilant *śar*).\n\n- By **8.2.66 ( sasajuṣo ruḥ):** The final *s* of the nominative plural becomes *ru* (i.e., visarga *ḥ*).\n- By **8.3.35 (śarpare visarjanīyaḥ):** The visarga is retained (or becomes visarga) before a *śar* consonant (śa, ṣa, sa, and their class). But more specifically—\n- By **8.3.34 (visarjanīyasya saḥ):** The visarga becomes *s*, which then before *ca* (a *cap*-class letter = *śar*) becomes **ś**.\n\n> *pāṇḍavāḥ + ca* → *pāṇḍavāśca*\n\n---\n\n### Junction 2: *pāṇḍavāśca + eva* → *pāṇḍavāścaiva*\n\nThe word *ca* ends in short *a*, and *eva* begins with short *e* (a *guna* vowel). These two unlike vowels undergo **Vṛddhi / Pūrvarūpa**? No — *a + e* → **ai** by the rule of *vṛddhi sandhi*:\n\n- By **6.1.88 (vṛddhireci):** When *a/ā* is followed by an *ec* vowel (*e, o, ai, au*), they combine to give the corresponding Vṛddhi: *a + e* → **ai**.\n\n> *ca + eva* → *caiva*\n\n---\n\n## Summary Table\n\n| Step | Before | Rule | After |\n|------|--------|------|-------|\n| 1 | pāṇḍavāḥ + ca | 8.3.34–35 (visarga → ś before śar) | pāṇḍavāśca |\n| 2 | ca + eva | 6.1.88 vṛddhireci (a + e → ai) | caiva |\n| **Final** | | | **pāṇḍavāścaiva** |\n\n---\n\nAnswer: pāṇḍavāḥ ca eva",
+    "auto_pass": true,
+    "tools": true
+  },
+  {
+    "question": "Split the sandhi in: kimakurvata",
+    "expected": "kim akurvata",
+    "answer": "Answer: (tool loop limit reached)",
+    "auto_pass": false,
+    "tools": true
+  },
+  {
+    "question": "Split the sandhi in: karmaṇyevādhikāraste",
+    "expected": "karmaṇi eva adhikāraḥ te",
+    "answer": "Here is the full sandhi split with analysis:\n\n---\n\n## karmaṇyevādhikāraste\n\n**Split:** **karmaṇi + eva + adhikāraḥ + te**\n\n---\n\n### Sandhi 1: karmaṇi + eva → karmaṇyeva\n\n- The final **i** of *karmaṇi* is an *ik* vowel (i, u, ṛ, ḷ) followed by a dissimilar vowel **e**.\n- Rule: **6.1.77 — iko yaṇ aci** (*इको यणचि*): An *ik* vowel is replaced by the corresponding *yaṇ* semi-vowel (y, v, r, l) when followed by a vowel (*ac*).\n- **i → y**, giving *karmaṇy-eva*.\n\n---\n\n### Sandhi 2: eva + adhikāraḥ → evādhikāraḥ\n\n- Final **a** of *eva* + initial **a** of *adhikāraḥ* → **ā** (savarṇa dīrgha).\n- Rule: **6.1.101 — akaḥ savarne dīrghaḥ** (*अकः सवर्णे दीर्घः*): When an *ak* vowel (a, i, u, ṛ) is followed by a *savarṇa* (homogeneous) vowel, the two are replaced by a single long vowel.\n- **a + a → ā**, giving *evādhikāraḥ*.\n\n---\n\n### Sandhi 3: adhikāraḥ + te → adhikāraste\n\nThis involves two steps:\n\n1. **8.2.66 — sasajuṣo ruḥ** (*ससजुषो रुः*): The final **s** of *visarga* origin becomes **ru** (i.e., **r**-with-u-resonance), so *adhikāraḥ* → *adhikāraru*.\n2. **8.3.15 — kharavasānayoḥ visarjanīyaḥ** (*खरवसानयोर्विसर्जनीयः*): The *ru* becomes a **visarga (ḥ)** before a *khar* (voiceless) consonant like **t**.\n- **aḥ + t → as + t** (the visarga before **t** is written as **s** in IAST), giving *adhikāraste*.\n\n---\n\n## Final Answer\n\n| Input | Output |\n|---|---|\n| karmaṇyevādhikāraste | **karmaṇi + eva + adhikāraḥ + te** |\n\nAnswer: karmaṇi + eva + adhikāraḥ + te",
+    "auto_pass": true,
+    "tools": true
+  },
+  {
+    "question": "What is the verbal root of the form akurvata?",
+    "expected": "kṛ",
+    "answer": "Even without a direct sūtra match from the tool, the grammatical analysis is well established. Here is the full breakdown:\n\n---\n\n### Analysis of *akurvata*\n\n| Element | Form | Function |\n|---|---|---|\n| *a-* | augment (*aṭ*) | marks past (laṅ) |\n| *kurv-* | modified root stem | from √**kṛ** |\n| *-ata* | ātmanepada 3rd pl. laṅ ending | \"they\" (middle voice) |\n\n### Root\n\nThe verbal root is **√kṛ** (also cited in Dhātupāṭha as **ḍukṛñ**, meaning *karaṇe* — \"to do, to make\").\n\n- The root **kṛ** takes the *śap* vikaraṇa (class 8 verb → actually it uses the *u* vikaraṇa), producing the stem **karo/kuru**, which before vowel-initial endings becomes **kurv-**.\n- *akurvata* thus means: **\"they were doing / they did\"** (3rd person plural, imperfect, ātmanepada).\n\n---\n\nAnswer: √kṛ",
+    "auto_pass": false,
+    "tools": true
+  },
+  {
+    "question": "Name the lakāra (tense/mood) of akurvata, using the Sanskrit term.",
+    "expected": "laṅ",
+    "answer": "The sūtra **3.2.111 – *anadyatane laṅ*** confirms the identification.\n\n---\n\nHere is the full analysis of **akurvata**:\n\n| Element | Value |\n|---|---|\n| Root | √kṛ (to do) |\n| Augment (*āgama*) | *aṭ* (the **a-** prefix) |\n| Stem | *kurv-* (reduplication-free present stem) |\n| Ending | *-ata* (3rd person plural, ātmanepada) |\n| Voice (*pada*) | Ātmanepada |\n| Person/Number | Prathamapuruṣa, Bahuvacanam (3rd pl.) |\n| **Lakāra** | **Laṅ** |\n\nThe augment *aṭ* (imperfect marker **a-**) combined with the present stem is the hallmark of **Laṅ**, which, per Pāṇini's sūtra **3.2.111 (*anadyatane laṅ*)**, is used for past action **not of today** (*anadyatana*, remote/general past).\n\n**akurvata** = \"they were doing / they did\" (past, not today)\n\nAnswer: laṅ",
+    "auto_pass": true,
+    "tools": true
+  },
+  {
+    "question": "Identify case and number of yuyutsavaḥ (from yuyutsu).",
+    "expected": "nominative plural",
+    "answer": "No specific sūtra matches were returned, but the grammatical analysis can be done directly from Pāṇinian principles. Here is the full breakdown:\n\n---\n\n## Analysis of *yuyutsavaḥ*\n\n### Base Form (Stem)\n- **yuyutsu** — a *desiderative (san)* nominal stem derived from √*yudh* (to fight), meaning **\"one who desires to fight / eager to fight\"**\n- It belongs to the **u-stem** (masculine) declension.\n\n---\n\n### Morphological Breakdown\n\n| Element | Form |\n|---|---|\n| Stem | *yuyutsu* |\n| Ending | *-avaḥ* (← *u* + *as* → *avaḥ*, with visarga sandhi) |\n\nThe ending *-avaḥ* comes from:\n- Stem-final **u** + **as** (the prātipadika ending) → **u + as → avaḥ** (by guṇa of *u* → *o*, then *o* + *s* → *avaḥ* before pause/visarga)\n\n---\n\n### Identification\n\n| Feature | Value |\n|---|---|\n| **Case** | **Nominative** (*prathamā*) |\n| **Number** | **Plural** (*bahuvacanam*) |\n| **Gender** | Masculine |\n\n---\n\n### Summary\n*yuyutsavaḥ* is the **nominative plural, masculine** of *yuyutsu*, meaning **\"those who desire to fight\"** — famously used at the very opening of the Bhagavadgītā (BG 1.1: *...dharmakṣetre kurukṣetre samavetā yuyutsavaḥ...*).\n\nAnswer: prathamā vibhakti, bahuvacana (nominative plural, masculine) of yuyutsu.",
+    "auto_pass": false,
+    "tools": true
+  },
+  {
+    "question": "Which Aṣṭādhyāyī sūtra number is 'ād guṇaḥ'?",
+    "expected": "6.1.87",
+    "answer": "The sūtra **ād guṇaḥ** (आद्गुणः) is found at **6.1.87** in the Aṣṭādhyāyī.\n\nThis is a sandhi rule which states that when **a/ā (आ)** is followed by a dissimilar vowel, the two combine to form the corresponding **guṇa** vowel. For example, **a + i → e**, **a + u → o**, etc.\n\nAnswer: 6.1.87",
+    "auto_pass": true,
+    "tools": true
+  },
+  {
+    "question": "Which Aṣṭādhyāyī sūtra number is 'eco'yavāyāvaḥ'?",
+    "expected": "6.1.78",
+    "answer": "The sūtra **'eco'yavāyāvaḥ'** (एचोऽयवायावः) is found at **6.1.78** of the Aṣṭādhyāyī.\n\nThis sūtra deals with the substitution of the diphthong vowels (ec: e, o, ai, au) by their respective semi-vowel + vowel combinations:\n- **e** → **ay**\n- **o** → **av**\n- **ai** → **āy**\n- **au** → **āv**\n\nThis rule applies when these vowels are followed by another vowel (in sandhi contexts).\n\nAnswer: 6.1.78",
+    "auto_pass": true,
+    "tools": true
+  },
+  {
+    "question": "Which Aṣṭādhyāyī sūtra number is 'vṛddhir eci'?",
+    "expected": "6.1.88",
+    "answer": "The sūtra **vṛddhir eci** (वृद्धिरेचि) is sūtra number **6.1.88** in the Aṣṭādhyāyī.\n\nThis sūtra states that **vṛddhi** (the vowels ā, ai, au) replaces the preceding vowel when an **ec** vowel (e, o, ai, au) follows, in the context of vowel sandhi (specifically, it describes the substitution that produces a vṛddhi vowel before an ec vowel).\n\nAnswer: 6.1.88",
+    "auto_pass": true,
+    "tools": true
+  },
+  {
+    "question": "Which Aṣṭādhyāyī sūtra number is 'stoḥ ścunā ścuḥ'?",
+    "expected": "8.4.40",
+    "answer": "The sūtra **stoḥ ścunā ścuḥ** (स्तोः श्चुना श्चुः) is found at **8.4.40** in the Aṣṭādhyāyī.\n\nThis sūtra deals with the rule of **ścutva** (palatalization), whereby a dental sound from the *s*-group (स्तु, i.e., *s* and the dentals *t, th, d, dh, n*) becomes the corresponding palatal (*ś*-group: *ś, c, ch, j, jh, ñ*) when it comes into contact with a palatal (*ścuḥ*).\n\nAnswer: 8.4.40",
+    "auto_pass": true,
+    "tools": true
+  },
+  {
+    "question": "Name the specific subtype of tatpuruṣa (using the Sanskrit term for the case relationship) for rājapuruṣa.",
+    "expected": "ṣaṣṭhī",
+    "answer": "The tool confirms the relevant sūtra: **Aṣṭādhyāyī 2.2.8 — *ṣaṣṭhī***, which licenses the **ṣaṣṭhī-tatpuruṣa** (genitive determinative compound).\n\n### Analysis of *rājapuruṣa*\n\n- **Vigraha (dissolution):** *rājñaḥ puruṣaḥ* — \"the man **of** the king / the king's man\"\n- The first member (*rājan-*) stands in a **ṣaṣṭhī (genitive)** relationship to the second member (*puruṣa*).\n- Under Pāṇini's classification of tatpuruṣa compounds by the case of the suppressed first member, this is therefore a **ṣaṣṭhī-tatpuruṣa**.\n\n---\n\nAnswer: ṣaṣṭhī-tatpuruṣa",
+    "auto_pass": true,
+    "tools": true
+  },
+  {
+    "question": "Name the compound type (Sanskrit term) of mahābāhu (one with mighty arms).",
+    "expected": "bahuvrīhi",
+    "answer": "The sūtra **Aṣṭādhyāyī 2.2.24** — *anekam anyapadārthe* — is the key rule here. It states that a compound consisting of **multiple members** whose overall meaning refers to **another (external) referent** (anyapadārtha) is a **Bahuvrīhi**.\n\n---\n\n### Analysis of *mahābāhu*\n\n| Element | Meaning |\n|---|---|\n| *mahā* | great/mighty |\n| *bāhu* | arm |\n| Combined literal meaning | \"great arms\" |\n| Actual (intended) meaning | **one who has great/mighty arms** (e.g., a hero or deity) |\n\nThe compound does **not** denote its own constituent members as the primary meaning. Instead, it describes an **external person or entity** — \"one who possesses mighty arms.\" The referent is neither *mahā* nor *bāhu* alone, but a **third entity** qualified by both.\n\nThis is the hallmark of a **Bahuvrīhi** compound: the whole compound becomes an **adjective** pointing to something outside itself.\n\n---\n\nAnswer: bahuvrīhi",
+    "auto_pass": true,
+    "tools": true
+  }
+]

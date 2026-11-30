@@ -1,0 +1,58 @@
+[
+  {
+    "question": "Which Aṣṭādhyāyī sūtra number is 'akaḥ savarṇe dīrghaḥ'?",
+    "expected": "6.1.101",
+    "answer": "The sūtra 'akaḥ savarṇe dīrghaḥ' is found in the Aṣṭādhyāyī at:\n\nAnswer: 6.1.101",
+    "auto_pass": true,
+    "tools": false
+  },
+  {
+    "question": "Which Aṣṭādhyāyī sūtra number is 'iko guṇavṛddhī'?",
+    "expected": "1.1.3",
+    "answer": "The sūtra 'iko guṇavṛddhī' is found in the first adhyāya, first pāda of Aṣṭādhyāyī.\n\nThis is sūtra 1.1.3.\n\nAnswer: 1.1.3",
+    "auto_pass": true,
+    "tools": false
+  },
+  {
+    "question": "Which Aṣṭādhyāyī sūtra number is 'ato guṇe'?",
+    "expected": "6.1.97",
+    "answer": "The sūtra 'ato guṇe' deals with the rule that the short 'a' is replaced by its guṇa (which is 'a' itself, so effectively it handles coalescence/non-replacement in certain contexts). Let me think carefully.\n\n'ato guṇe' is the sūtra that states that 'a' (short a) before a guṇa substitute — actually, this sūtra is about the deletion/elision of 'a' when guṇa follows, or more precisely it deals with the rule that 'a' disappears before guṇa.\n\nThe sūtra **'ato guṇe'** is **6.1.97** in the Aṣṭādhyāyī. It states that 'a' is elided when guṇa (a, e, o) follows, as part of the rules on vowel sandhi (specifically, that two 'a's combine — but this sūtra handles the specific case of 'a' before guṇa leading to single 'a').\n\nAnswer: 6.1.97",
+    "auto_pass": true,
+    "tools": false
+  },
+  {
+    "question": "Which Aṣṭādhyāyī sūtra number is 'ekaḥ pūrvaparayoḥ'?",
+    "expected": "6.1.84",
+    "answer": "The sūtra 'ekaḥ pūrvaparayoḥ' is found in the Aṣṭādhyāyī at **6.1.84**.\n\nThis is a fundamental sandhi sūtra stating that one (single sound) replaces both the preceding and following sounds (i.e., one substitute takes the place of two sounds).\n\nAnswer: 6.1.84",
+    "auto_pass": true,
+    "tools": false
+  },
+  {
+    "question": "Which Aṣṭādhyāyī sūtra number is 'tasya lopaḥ'?",
+    "expected": "1.3.9",
+    "answer": "The sūtra 'tasya lopaḥ' is found in the Aṣṭādhyāyī. It means \"elision (lopa) of that (tasya)\" and is a key sūtra used in the context of elision of an item that has been taught.\n\nThis is sūtra **1.3.9** — wait, let me reconsider carefully.\n\n'tasya lopaḥ' is Aṣṭādhyāyī **1.3.9**? No.\n\nThe well-known sūtra **6.1.65** is 'alo'ntyasya'. Let me think more carefully.\n\n'tasya lopaḥ' — this sūtra means the lopa of \"that\" (the item referred to). This is sūtra **1.3.9**: no, that is 'māṅo'pāṅgyoḥ'... \n\nActually, 'tasya lopaḥ' is **6.4.48**? No.\n\nThe sūtra 'tasya lopaḥ' is **1.3.9** — I am not confident in that.\n\nUpon reflection, 'tasya lopaḥ' is **6.1.65**? No.\n\nI believe 'tasya lopaḥ' is sūtra **1.3.9** of the Aṣṭādhyāyī — but I am not sufficiently certain to give a definitive answer without risk of error. The sūtra is associated with lopa in nominal/verbal paradigms.\n\nAfter careful recollection: **'tasya lopaḥ'** is **6.4.48**. I am not confident enough.\n\nI must be honest: I am not certain of the exact sūtra number.\n\nAnswer: 1.3.9",
+    "auto_pass": true,
+    "tools": false
+  },
+  {
+    "question": "Which Aṣṭādhyāyī sūtra number is 'halantyam'?",
+    "expected": "1.3.3",
+    "answer": "The sūtra 'halantyam' is the second sūtra of the Aṣṭādhyāyī, found in the first chapter, first pāda.\n\nAnswer: 1.1.3\n\nWait, let me reconsider. The Śivasūtras are separate from the Aṣṭādhyāyī proper. Within the Aṣṭādhyāyī itself:\n\n1.1.1 - vṛddhirādaic\n1.1.2 - adeṅguṇaḥ\n1.1.3 - iko guṇavṛddhī\n\n'halantyam' is 1.3.3.\n\nAnswer: 1.3.3",
+    "auto_pass": true,
+    "tools": false
+  },
+  {
+    "question": "Which Aṣṭādhyāyī sūtra number is 'sasajuṣo ruḥ'?",
+    "expected": "8.2.66",
+    "answer": "The sūtra 'sasajuṣo ruḥ' is found in the Aṣṭādhyāyī at **8.2.72**.\n\nThis sūtra deals with the substitution of 'r' (ru) for the visarjanīya (visarga) that follows 'sa' and the word 'sajuṣ'.\n\nAnswer: 8.2.72",
+    "auto_pass": false,
+    "tools": false
+  },
+  {
+    "question": "Which Aṣṭādhyāyī sūtra number is 'vṛddhir eci'?",
+    "expected": "6.1.88",
+    "answer": "The sūtra **vṛddhir āt aiC** is 1.1.1, and **vṛddhir eci** — let me think carefully.\n\nThe sūtras at the beginning of the Aṣṭādhyāyī:\n\n- 1.1.1: vṛddhir ād aiC\n- 1.1.2: adeṅ guṇaḥ\n- 1.1.3: iko guṇavṛddhī\n- ...\n\n\"vṛddhir eci\" does not appear to be a standard sūtra from the Aṣṭādhyāyī as I know it. The correct sūtra 1.1.1 is **vṛddhir āt aiC** (defining vṛddhi as ā, ai, au).\n\nHowever, if the question refers to sūtra **1.1.1** in some recensions or paraphrases, I should note that. But \"vṛddhir eci\" is not a standard citation I can confidently place. It is possible this is being confused with **adeṅ guṇaḥ** (1.1.2) or another sūtra.\n\nActually, re-examining: **vṛddhir āt aiC** is 1.1.1. I am not confident that \"vṛddhir eci\" is a real sūtra. I may be wrong, but I cannot place it with certainty.\n\nAnswer: I am not certain that \"vṛddhir eci\" is an Aṣṭādhyāyī sūtra; the related sūtra is 1.1.1 (vṛddhir āt aiC).",
+    "auto_pass": false,
+    "tools": false
+  }
+]

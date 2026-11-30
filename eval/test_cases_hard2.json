@@ -1,0 +1,22 @@
+﻿[
+  {"question": "Give the perfect 3rd person singular (parasmaipada) of gam.", "expected": "jagāma"},
+  {"question": "Give the perfect 3rd person singular (parasmaipada) of dṛś.", "expected": "dadarśa"},
+  {"question": "Give the aorist 3rd person singular (parasmaipada) of kṛ.", "expected": "akārṣīt"},
+  {"question": "Give the aorist 3rd person singular (parasmaipada) of gam.", "expected": "agamat"},
+  {"question": "Give the simple future 3rd person singular (parasmaipada) of bhū.", "expected": "bhaviṣyati"},
+  {"question": "Give the periphrastic future 3rd person singular of kṛ.", "expected": "kartā"},
+  {"question": "Give the present passive 3rd person singular of kṛ.", "expected": "kriyate"},
+  {"question": "Give the causative present 3rd person singular of kṛ.", "expected": "kārayati"},
+  {"question": "Give the desiderative present 3rd person singular of kṛ.", "expected": "cikīrṣati"},
+  {"question": "Give the potential (vidhiliṅ) 3rd person singular (parasmaipada) of bhū.", "expected": "bhavet"},
+  {"question": "What is the genitive plural of nadī?", "expected": "nadīnām"},
+  {"question": "What is the locative singular of agni?", "expected": "agnau"},
+  {"question": "What is the nominative singular masculine of bhagavat?", "expected": "bhagavān"},
+  {"question": "What is the accusative plural of go (cow)?", "expected": "gāḥ"},
+  {"question": "Join with sandhi: tat + śrutvā", "expected": "tacchrutvā"},
+  {"question": "Join with sandhi: jagat + nātha", "expected": "jagannātha"},
+  {"question": "Join with sandhi: mahā + ṛṣi", "expected": "maharṣi"},
+  {"question": "Join with sandhi: vāk + īśa", "expected": "vāgīśa"},
+  {"question": "Join with sandhi: nis + phala", "expected": "niṣphala"},
+  {"question": "Join with sandhi: sat + cit", "expected": "saccit"}
+]
