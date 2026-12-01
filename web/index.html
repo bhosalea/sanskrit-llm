@@ -1,0 +1,207 @@
+﻿<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sanskrit tutor (test console)</title>
+<style>
+:root{--bg:#fafaf7;--panel:#fff;--text:#1d1d1b;--muted:#6b6b66;--line:#deded8;--accent:#8a3b12;--accent-bg:#fbeee6;--user:#eef3f8;--code:#f1f1ec}
+@media (prefers-color-scheme: dark){:root{--bg:#161614;--panel:#1f1f1d;--text:#ecece6;--muted:#a3a39b;--line:#34342f;--accent:#f0a878;--accent-bg:#2c211a;--user:#1b2530;--code:#2a2a27}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--text);font:16px/1.55 system-ui,"Segoe UI","Noto Sans Devanagari","Nirmala UI",sans-serif}
+.wrap{max-width:900px;margin:0 auto;padding:16px}
+h1{font-size:20px;margin:8px 0 2px}
+.sub{color:var(--muted);font-size:14px;margin-bottom:12px}
+.groups{display:grid;gap:10px;margin-bottom:14px}
+.g b{display:block;font-size:12px;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:4px}
+.chips{display:flex;flex-wrap:wrap;gap:6px}
+.chip{border:1px solid var(--line);background:var(--panel);color:var(--text);border-radius:999px;padding:5px 11px;font-size:13px;cursor:pointer;text-align:left}
+.chip:hover{border-color:var(--accent);color:var(--accent)}
+#log{display:flex;flex-direction:column;gap:12px;margin:14px 0}
+.msg{border:1px solid var(--line);border-radius:12px;padding:10px 14px;background:var(--panel);overflow-wrap:anywhere}
+.msg.user{background:var(--user);align-self:flex-end;max-width:85%}
+.msg p{margin:.4em 0}
+.msg h3,.msg h4,.msg h5{margin:.8em 0 .3em}
+.msg code,.msg pre{background:var(--code);border-radius:6px}
+.msg code{padding:1px 5px;font-size:.92em}
+.msg pre{padding:8px 10px;overflow-x:auto;font-size:12.5px;white-space:pre-wrap}
+.tw{overflow-x:auto;margin:.6em 0}
+table{border-collapse:collapse;font-size:14px;min-width:100%}
+th,td{border:1px solid var(--line);padding:4px 8px;text-align:left;vertical-align:top}
+th{background:var(--code)}
+blockquote{margin:.5em 0;padding:.1em .9em;border-left:3px solid var(--accent);color:var(--muted)}
+hr{border:0;border-top:1px solid var(--line);margin:.8em 0}
+.meta{margin-top:8px;font-size:12px;color:var(--muted)}
+.tag{display:inline-block;background:var(--accent-bg);color:var(--accent);border-radius:6px;padding:0 6px;margin-right:4px}
+details{margin-top:6px;font-size:13px}
+summary{cursor:pointer;color:var(--muted)}
+.dots span{animation:b 1s infinite;display:inline-block}
+.dots span:nth-child(2){animation-delay:.15s}
+.dots span:nth-child(3){animation-delay:.3s}
+@keyframes b{0%,80%,100%{opacity:.2}40%{opacity:1}}
+.bar{position:sticky;bottom:0;background:var(--bg);padding:10px 0 14px;border-top:1px solid var(--line)}
+.row{display:flex;gap:8px;align-items:flex-end}
+textarea{flex:1;resize:vertical;min-height:46px;max-height:200px;padding:10px 12px;border:1px solid var(--line);border-radius:10px;background:var(--panel);color:var(--text);font:inherit}
+button.send{padding:10px 18px;border:0;border-radius:10px;background:var(--accent);color:var(--bg);font:inherit;cursor:pointer}
+button.send:disabled{opacity:.5;cursor:default}
+.opts{display:flex;gap:14px;align-items:center;font-size:13px;color:var(--muted);margin-top:8px;flex-wrap:wrap}
+.opts button{background:none;border:0;color:var(--muted);text-decoration:underline;cursor:pointer;font:inherit}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <h1>Sanskrit tutor (test console)</h1>
+  <div class="sub">Local test page. Each message is answered on its own. Click a sample or type your own question.</div>
+  <div class="groups" id="groups"></div>
+  <div id="log"></div>
+  <div class="bar">
+    <div class="row">
+      <textarea id="inp" placeholder="Ask a question. Enter sends, Shift+Enter adds a new line."></textarea>
+      <button class="send" id="send">Send</button>
+    </div>
+    <div class="opts">
+      <label><input type="checkbox" id="tools" checked> Use grammar tools (verb forms, sandhi, sūtra lookup)</label>
+      <button id="clear" type="button">Clear</button>
+    </div>
+  </div>
+</div>
+<script>
+const GROUPS = [
+  ["Verb forms (checked by the rule engine)", [
+    "Give the aorist 3rd person singular of gam.",
+    "What is the potential 3rd person singular of bhū?",
+    "Conjugate kṛ in the present tense, 3rd person plural.",
+    "Give the benedictive 3rd person singular of bhū."]],
+  ["Sandhi joins", [
+    "Join with sandhi: vāk + īśa",
+    "Join with sandhi: nis + phala",
+    "Join with sandhi: jagat + nātha",
+    "What happens when tat meets ca?"]],
+  ["Sūtra lookup", [
+    "Which Aṣṭādhyāyī sūtra number is 'vṛddhir eci'?",
+    "Which sutra says iko yaṇaci?",
+    "Which Aṣṭādhyāyī sūtra number is 'devatādvandve ca'?",
+    "Which Aṣṭādhyāyī sūtra number is 'rāmaḥ vanaṃ gacchati'?"]],
+  ["Explanations (derivation table)", [
+    "Why is the aorist 3rd person singular of bhū abhūt and not abhūṣīt?",
+    "Explain how gacchati is formed from gam in the present tense."]],
+  ["Outside the tools (answered by the model alone, unchecked)", [
+    "Give the causative present 3rd person singular of kṛ.",
+    "Give the present 3rd person singular of upa-gam.",
+    "Split the sandhi in: karmaṇyevādhikāraste",
+    "What is the genitive plural of nadī?"]]
+];
+
+const $ = id => document.getElementById(id);
+const log = $("log"), inp = $("inp"), sendBtn = $("send"), toolsBox = $("tools");
+let busy = false;
+
+function esc(s){ return String(s).replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;"); }
+function inline(s){
+  s = esc(s);
+  s = s.replace(/`([^`]+)`/g, "<code>$1</code>");
+  s = s.replace(/\*\*([^*]+)\*\*/g, "<strong>$1</strong>");
+  s = s.replace(/\*([^*\n]+)\*/g, "<em>$1</em>");
+  return s;
+}
+const SEP = /^\s*\|[\s:\-|]+\|?\s*$/;
+const LISTRE = /^\s*([-*]|\d+\.)\s+/;
+function isBlockStart(l, n){
+  return /^\s*$/.test(l) || /^#{1,4}\s/.test(l) || /^\s*>/.test(l) || LISTRE.test(l) ||
+         /^\s*(-{3,}|\*{3,})\s*$/.test(l) || (/^\s*\|/.test(l) && n !== undefined && SEP.test(n));
+}
+function cells(l){ return l.trim().replace(/^\|/, "").replace(/\|$/, "").split("|").map(c => inline(c.trim())); }
+function md(src){
+  const L = src.replace(/\r/g, "").split("\n"), out = [];
+  let i = 0, m;
+  while (i < L.length){
+    const l = L[i];
+    if (/^\s*$/.test(l)){ i++; continue; }
+    if (/^\s*\|/.test(l) && i + 1 < L.length && SEP.test(L[i+1])){
+      const head = cells(l); i += 2; const rows = [];
+      while (i < L.length && /^\s*\|/.test(L[i])){ rows.push(cells(L[i])); i++; }
+      out.push('<div class="tw"><table><thead><tr>' + head.map(c => "<th>" + c + "</th>").join("") +
+               "</tr></thead><tbody>" + rows.map(r => "<tr>" + r.map(c => "<td>" + c + "</td>").join("") + "</tr>").join("") +
+               "</tbody></table></div>");
+      continue;
+    }
+    if ((m = l.match(/^(#{1,4})\s+(.*)$/))){
+      const n = Math.min(m[1].length + 2, 5);
+      out.push("<h" + n + ">" + inline(m[2]) + "</h" + n + ">"); i++; continue;
+    }
+    if (/^\s*(-{3,}|\*{3,})\s*$/.test(l)){ out.push("<hr>"); i++; continue; }
+    if (/^\s*>/.test(l)){
+      const q = [];
+      while (i < L.length && /^\s*>/.test(L[i])){ q.push(inline(L[i].replace(/^\s*>\s?/, ""))); i++; }
+      out.push("<blockquote>" + q.join("<br>") + "</blockquote>"); continue;
+    }
+    if (LISTRE.test(l)){
+      const ord = /^\s*\d+\./.test(l), items = [];
+      while (i < L.length && LISTRE.test(L[i])){ items.push("<li>" + inline(L[i].replace(LISTRE, "")) + "</li>"); i++; }
+      out.push((ord ? "<ol>" : "<ul>") + items.join("") + (ord ? "</ol>" : "</ul>")); continue;
+    }
+    const p = [];
+    while (i < L.length && !isBlockStart(L[i], L[i+1])){ p.push(inline(L[i])); i++; }
+    if (!p.length){ p.push(inline(L[i])); i++; }
+    out.push("<p>" + p.join("<br>") + "</p>");
+  }
+  return out.join("");
+}
+
+function add(kind, html){
+  const d = document.createElement("div");
+  d.className = "msg " + (kind === "user" ? "user" : "bot");
+  d.innerHTML = html;
+  log.appendChild(d);
+  d.scrollIntoView({block: "nearest"});
+  return d;
+}
+function meta(d){
+  const offered = (d.tools_offered || []).map(t => '<span class="tag">' + esc(t) + "</span>").join("") || "none";
+  const calls = d.tool_calls || [];
+  let h = '<div class="meta">Tools offered: ' + offered + " · tool calls: " + calls.length + " · " + (d.seconds || 0) + " s</div>";
+  if (calls.length){
+    h += "<details><summary>Show tool calls</summary>" +
+         calls.map(c => "<pre>" + esc(c.tool + "(" + JSON.stringify(c.input) + ")\n→ " + c.output) + "</pre>").join("") +
+         "</details>";
+  }
+  return h;
+}
+async function ask(q){
+  q = (q || inp.value).trim();
+  if (!q || busy) return;
+  busy = true; sendBtn.disabled = true; inp.value = "";
+  add("user", "<p>" + esc(q) + "</p>");
+  const wait = add("bot", '<div class="dots"><span>●</span><span>●</span><span>●</span></div>');
+  try {
+    const r = await fetch("/chat", {method: "POST", headers: {"Content-Type": "application/json"},
+                                    body: JSON.stringify({message: q, use_tools: toolsBox.checked})});
+    if (!r.ok) throw new Error("HTTP " + r.status);
+    const d = await r.json();
+    wait.innerHTML = md(d.reply || "(empty reply)") + meta(d);
+  } catch (e) {
+    wait.innerHTML = "<p>Could not get a reply: " + esc(e) + "</p>";
+  }
+  wait.scrollIntoView({block: "nearest"});
+  busy = false; sendBtn.disabled = false; inp.focus();
+}
+
+const gbox = $("groups");
+GROUPS.forEach(([title, qs]) => {
+  const g = document.createElement("div"); g.className = "g";
+  g.innerHTML = "<b>" + esc(title) + '</b><div class="chips"></div>';
+  qs.forEach(q => {
+    const b = document.createElement("button"); b.className = "chip"; b.textContent = q;
+    b.addEventListener("click", () => ask(q));
+    g.querySelector(".chips").appendChild(b);
+  });
+  gbox.appendChild(g);
+});
+sendBtn.addEventListener("click", () => ask());
+$("clear").addEventListener("click", () => { log.innerHTML = ""; });
+inp.addEventListener("keydown", e => {
+  if (e.key === "Enter" && !e.shiftKey && !e.isComposing){ e.preventDefault(); ask(); }
+});
+</script>
+</body>
+</html>

@@ -1,4 +1,4 @@
-﻿import json, re, sys, time, unicodedata
+import json, re, sys, time, unicodedata
 from dotenv import load_dotenv
 import anthropic
 from tutor import ask
@@ -30,8 +30,9 @@ for c in cases:
     runs = []
     for _ in range(repeat):
         answer = ask(client, c["question"], SYSTEM, use_tools=use_tools)
-        got, exp = norm(extract(answer)), norm(c["expected"])
-        ok = got == exp or (c.get("match") == "contains" and exp in got)
+        got = norm(extract(answer))
+        exps = [norm(x) for x in (c["expected"] if isinstance(c["expected"], list) else [c["expected"]])]
+        ok = any(got == e or (c.get("match") == "contains" and e in got) for e in exps)
         runs.append({"answer": answer, "pass": ok})
     k = sum(r["pass"] for r in runs)
     total_pass += k

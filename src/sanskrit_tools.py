@@ -5,7 +5,7 @@ import os
 import re
 
 from indic_transliteration import sanscript
-from vidyut.prakriya import Data, Vyakarana, Pada, Prayoga, Lakara, Purusha, Vacana, DhatuPada
+from vidyut.prakriya import Data, Vyakarana, Pada, Prayoga, Lakara, Purusha, Vacana, DhatuPada, Source
 
 _BASE = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "data", "raw", "vidyut-latest")
 _VY = Vyakarana(log_steps=False)
@@ -94,7 +94,40 @@ def _derive_texts(entry, key, person, number, voice, pada_enum=None):
     return {_iast(p.text) for p in _VY.derive(Pada.Tinanta(**kwargs))}
 
 
-def verb_form(root, tense, person=3, number="singular", voice="active"):
+_VY_LOG = Vyakarana(log_steps=True)
+_SKIP_RULES = {"1.3.1", "1.3.2", "1.3.3", "1.3.8", "1.3.9", "1.3.78", "1.4.13", "1.4.14", "3.4.113", "3.4.114", "8.4.68"}
+_SUTRA_TEXT = None
+
+
+def _sutra_texts():
+    global _SUTRA_TEXT
+    if _SUTRA_TEXT is None:
+        _SUTRA_TEXT = {x.code: _iast(x.text) for x in Data(os.path.join(_BASE, "prakriya")).load_sutras()
+                       if x.source == Source.Ashtadhyayi}
+    return _SUTRA_TEXT
+
+
+def _fmt(parts):
+    return " + ".join(_iast(x) for x in parts if x)
+
+
+def _derivation(entry, key, person, number, voice, pada_enum, target):
+    kwargs = dict(dhatu=entry.dhatu, prayoga=getattr(Prayoga, _VOICE_ARG[voice]),
+                  lakara=getattr(Lakara, _LAKARA[key]), purusha=getattr(Purusha, _PERSON[person]),
+                  vacana=getattr(Vacana, _NUMBER[number]), dhatu_pada=pada_enum)
+    for pr in _VY_LOG.derive(Pada.Tinanta(**kwargs)):
+        if _iast(pr.text) != target:
+            continue
+        steps = []
+        for st in pr.history:
+            if str(st.source) != str(Source.Ashtadhyayi) or st.code in _SKIP_RULES:
+                continue
+            steps.append({"rule": st.code, "text": _sutra_texts().get(st.code, ""), "result": _fmt(st.result)})
+        return steps[:20]
+    return None
+
+
+def verb_form(root, tense, person=3, number="singular", voice="active", explain=False):
     key = tense.lower().strip()
     if key not in _LAKARA:
         return {"status": "error", "message": "unknown tense; use one of " + ", ".join(sorted(_LAKARA))}
@@ -129,6 +162,19 @@ def verb_form(root, tense, person=3, number="singular", voice="active"):
         result["by_pada"] = by_pada
     if rest:
         result["unlabelled"] = rest
+    if explain and by_pada:
+        deriv = {}
+        for label, enum in (("parasmaipada", DhatuPada.Parasmaipada), ("atmanepada", DhatuPada.Atmanepada)):
+            fs = by_pada.get(label)
+            if fs:
+                steps = _derivation(entry, key, person, number, voice, enum, fs[0])
+                if steps is not None:
+                    deriv[label] = {"form": fs[0], "steps": steps}
+        if deriv:
+            result["derivation"] = deriv
+            result["derivation_note"] = ("Steps come from a Paninian rule engine and are simplified: routine marker and definition rules are omitted. "
+                                         "Result strings contain technical marker letters such as ~ that are not part of the final word. "
+                                         "Only rules listed here may be cited by number.")
     return result
 
 
