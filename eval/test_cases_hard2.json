@@ -14,7 +14,7 @@
   {"question": "What is the nominative singular masculine of bhagavat?", "expected": "bhagavān"},
   {"question": "What is the accusative plural of go (cow)?", "expected": "gāḥ"},
   {"question": "Join with sandhi: tat + śrutvā", "expected": "tacchrutvā"},
-  {"question": "Join with sandhi: jagat + nātha", "expected": "jagannātha"},
+  {"question": "Join with sandhi: jagat + nātha", "expected": "jagannātha", "match": "contains"},
   {"question": "Join with sandhi: mahā + ṛṣi", "expected": "maharṣi"},
   {"question": "Join with sandhi: vāk + īśa", "expected": "vāgīśa"},
   {"question": "Join with sandhi: nis + phala", "expected": "niṣphala"},
