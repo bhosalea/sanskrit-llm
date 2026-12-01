@@ -1,4 +1,4 @@
-﻿import json, re, unicodedata
+import json, re, unicodedata
 from sutra_lookup import lookup_sutra
 import sanskrit_tools as st
 
@@ -26,7 +26,7 @@ VERB_TOOL = _tool(
      "tense": {"type": "string", "enum": sorted(st._LAKARA)},
      "person": {"type": "integer", "enum": [1, 2, 3]},
      "number": {"type": "string", "enum": ["singular", "dual", "plural"]},
-     "voice": {"type": "string", "enum": ["active", "passive", "impersonal"]}},
+     "voice": {"type": "string", "enum": ["active", "passive", "impersonal"], "description": "Default is active. Use passive or impersonal ONLY if the question asks for it."}},
     ["root", "tense"])
 
 SANDHI_TOOL = _tool(
@@ -48,6 +48,11 @@ SANDHI_RULES = (" To join two words with sandhi, call lookup_sandhi and report w
                 "If the status is not_covered, say the table has no rule and that your answer is unchecked.")
 TOOL_RULES = SUTRA_RULES
 
+STYLE_RULES = (" Style: keep explanations short and give the final answer directly, with no self-corrections or thinking aloud. "
+               "Do not cite Ashtadhyayi sutra numbers or sutra wording unless you got them from lookup_sutra in this conversation; describe the rule in words instead. "
+               "If you are not sure how a form is derived, say so rather than inventing a derivation. "
+               "When a tool returns forms, report them exactly as returned, with the labels the tool gives, and only for the tense, person, number and voice that were asked.")
+
 def _ascii(s):
     s = unicodedata.normalize("NFKD", s)
     return "".join(c for c in s if not unicodedata.combining(c)).lower()
@@ -55,16 +60,27 @@ def _ascii(s):
 def is_sutra_question(q):
     return bool(re.search(r"sutra|ashtadhyayi|astadhyayi", _ascii(q)) or "\u0938\u0942\u0924\u094d\u0930" in q)
 
-_VERB_WORDS = ("aorist", "perfect", "potential", "benedictive", "imperfect", "imperative", "conditional",
-               "future", "present", "person", "conjugat", "lakara", "parasmaipada", "atmanepada")
+_TENSES = ("aorist", "perfect", "potential", "optative", "benedictive", "imperfect", "imperative",
+           "conditional", "future", "present")
+_ANALYSIS = ("which tense", "what tense", "identify", "name the", "what is the root", "verbal root",
+             "parse", "analy")
+_SPLIT = ("split", "break", "separate", "dissolve", "undo")
 
 def is_verb_form_question(q):
     a = _ascii(q)
-    return bool(re.search(r"\b(give|generate|conjugate|write|derive)\b", a)) and any(w in a for w in _VERB_WORDS)
+    if any(w in a for w in _ANALYSIS):
+        return False
+    has_tense = any(w in a for w in _TENSES) or "conjugat" in a
+    has_slot = bool(re.search(r"\b(1st|2nd|3rd|first|second|third|person|singular|dual|plural)\b", a)) or "conjugat" in a
+    return has_tense and has_slot
 
 def is_sandhi_join_question(q):
     a = _ascii(q)
-    return "sandhi" in a and bool(re.search(r"\b(join|combine|apply)\b", a))
+    if any(w in a for w in _SPLIT):
+        return False
+    plus = re.search(r"[^\s\d+]\s*\+\s*[^\s\d+]", q)
+    joinish = re.search(r"\b(join|joins|joined|combine|combined|meets|meet|merge)\b", a)
+    return bool(plus or joinish)
 
 def _gate(question):
     tools, rules = [], ""
@@ -93,6 +109,7 @@ def ask(client, question, system, use_tools=False, max_tokens=1500):
     tools, rules = _gate(question) if use_tools else ([], "")
     if tools:
         system = system + rules
+    system = system + STYLE_RULES
     messages = [{"role": "user", "content": question}]
     for _ in range(8):
         kwargs = dict(model=MODEL, max_tokens=max_tokens, system=system, messages=messages)

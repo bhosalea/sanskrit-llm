@@ -124,7 +124,7 @@ def verb_form(root, tense, person=3, number="singular", voice="active"):
     all_forms = _dedupe(sorted(everything))
     labelled = {f for fs in by_pada.values() for f in fs}
     rest = [f for f in all_forms if f not in labelled]
-    result = {"status": "ok" if all_forms else "no_forms", "entry": exact[0], "forms": all_forms}
+    result = {"status": "ok" if all_forms else "no_forms", "entry": exact[0], "request": {"tense": key, "person": person, "number": number, "voice": voice}, "forms": all_forms}
     if by_pada:
         result["by_pada"] = by_pada
     if rest:
